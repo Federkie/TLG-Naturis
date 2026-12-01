@@ -122,7 +122,7 @@
         "fg": 26
       },
       { "id": "t_tree_hollowed_gold", "fg": 28, "rotates": false, "bg": 1 },
-      { "id": "mon_forest_raptor_static", "fg": 29, "rotates": false, "bg": 27 },
+      { "id": "mon_static_raptor", "fg": 29, "rotates": false, "bg": 27 },
       {
         "id": [
           "overlay_worn_storage_mon_forest_raptor",

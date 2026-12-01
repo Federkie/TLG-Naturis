@@ -18,6 +18,7 @@
     "symbol": "R",
     "color": "brown",
     "morale": 80,
+    "aggression": 40,
     "aggro_character": false,
     "melee_skill": 7,
     "melee_dice": 3,
@@ -27,11 +28,11 @@
     "melee_damage": [{ "damage_type": "cut", "amount": 5 }],
     "dodge": 1,
     "stomach_size": 9000,
-    "regenerates": 0,
+    "regenerates": 10,
     "regeneration_modifiers": [
-      ["critter_well_fed", 1]
+      ["critter_well_fed", 5]
     ],
-    "path_settings": { "max_dist": 10, "avoid_dangerous_fields": true, "avoid_sharp": true },
+    "path_settings": { "max_dist": 20, "avoid_dangerous_fields": true, "avoid_sharp": true },
     "anger_triggers": ["FRIEND_ATTACKED", "HURT"],
     "fear_triggers": ["FIRE"],
     "placate_triggers": ["PLAYER_WEAK"],
@@ -40,9 +41,22 @@
     "reproduction": { "baby_egg": "egg_forest_raptor", "baby_count": 1, "baby_timer": 30 },
     "baby_flags": ["AUTUMN"],
     "biosignature": { "biosig_item": "feces_manure", "biosig_timer": 20 },
-    "chat_topics": ["TALK_RAPTOR"],
+    "chat_topics": ["TALK_RAPTOR_EXPANDED"],
     "special_attacks": [
       ["EAT_CARRION", 100],
+      {
+        "id": "raptor_idle_sound",
+        "type": "spell",
+        "spell_data": { "id": "raptor_idle_sound" },
+        "cooldown": 600,
+        "allow_no_target": true,
+        "monster_message": "",
+        "condition": {
+          "not": {
+            "u_has_effect": "shut_up"
+          }
+        }
+      },
       {
         "id": "cut_throat",
         "cooldown": 15
@@ -130,6 +144,7 @@
     "symbol": "R",
     "color": "brown",
     "morale": 100,
+    "aggression": 40,
     "aggro_character": false,
     "melee_skill": 7,
     "melee_dice": 3,
@@ -139,11 +154,11 @@
     "melee_damage": [{ "damage_type": "cut", "amount": 2 }],
     "dodge": 5,
     "stomach_size": 9000,
-    "regenerates": 0,
+    "regenerates": 10,
     "regeneration_modifiers": [
-      ["critter_well_fed", 1]
+      ["critter_well_fed", 5]
     ],
-    "path_settings": { "max_dist": 10, "avoid_dangerous_fields": true, "avoid_sharp": true },
+    "path_settings": { "max_dist": 20, "avoid_dangerous_fields": true, "avoid_sharp": true },
     "anger_triggers": ["FRIEND_ATTACKED", "HURT"],
     "fear_triggers": ["SOUND"],
     "placate_triggers": ["PLAYER_WEAK"],
@@ -152,9 +167,22 @@
     "reproduction": { "baby_egg": "egg_forest_raptor", "baby_count": 1, "baby_timer": 30 },
     "baby_flags": ["AUTUMN"],
     "biosignature": { "biosig_item": "feces_manure", "biosig_timer": 20 },
-    "chat_topics": ["TALK_RAPTOR"],
+    "chat_topics": ["TALK_RAPTOR_EXPANDED"],
     "special_attacks": [
       ["EAT_CARRION", 100],
+      {
+        "id": "raptor_idle_sound",
+        "type": "spell",
+        "spell_data": { "id": "raptor_idle_sound" },
+        "cooldown": 600,
+        "allow_no_target": true,
+        "monster_message": "",
+        "condition": {
+          "not": {
+            "u_has_effect": "shut_up"
+          }
+        }
+      },
       {
         "id": "cut_throat",
         "cooldown": 10,
@@ -247,6 +275,7 @@
     "symbol": "R",
     "color": "brown",
     "morale": 150,
+    "aggression": 60,
     "aggro_character": false,
     "melee_skill": 7,
     "melee_dice": 4,
@@ -256,11 +285,11 @@
     "melee_damage": [{ "damage_type": "cut", "amount": 4 }],
     "dodge": 3,
     "stomach_size": 9000,
-    "regenerates": 0,
+    "regenerates": 10,
     "regeneration_modifiers": [
-      ["critter_well_fed", 1]
+      ["critter_well_fed", 5]
     ],
-    "path_settings": { "max_dist": 10, "avoid_dangerous_fields": true, "avoid_sharp": true },
+    "path_settings": { "max_dist": 20, "avoid_dangerous_fields": true, "avoid_sharp": true },
     "anger_triggers": ["FRIEND_ATTACKED", "HURT"],
     "fear_triggers": ["SOUND"],
     "placate_triggers": ["PLAYER_WEAK"],
@@ -269,9 +298,22 @@
     "reproduction": { "baby_egg": "egg_forest_raptor", "baby_count": 1, "baby_timer": 30 },
     "baby_flags": ["AUTUMN"],
     "biosignature": { "biosig_item": "feces_manure", "biosig_timer": 20 },
-    "chat_topics": ["TALK_RAPTOR"],
+    "chat_topics": ["TALK_RAPTOR_EXPANDED"],
     "special_attacks": [
       ["EAT_CARRION", 100],
+      {
+        "id": "raptor_idle_sound",
+        "type": "spell",
+        "spell_data": { "id": "raptor_idle_sound" },
+        "cooldown": 600,
+        "allow_no_target": true,
+        "monster_message": "",
+        "condition": {
+          "not": {
+            "u_has_effect": "shut_up"
+          }
+        }
+      },
       {
         "id": "cut_throat",
         "cooldown": 10,

@@ -1,0 +1,46 @@
+[
+  {
+  "type": "ITEM",
+"category": "spare_parts",
+  "id": "naturis_sample_prepared_small",
+  "name": { "str": "small prepared sample" },
+  "weight": "10 g",
+  "color": "brown",
+  "symbol": ",",
+  "description": "A naturis sample prepared for further analysis.",
+  "price_postapoc": "1 USD",
+  "material": ["flesh", "glass"],
+  "volume": "10 ml",
+  "melee_damage": { "bash": 1 }
+},
+{
+  "type": "ITEM",
+  "category": "spare_parts",
+  "id": "naturis_sample_prepared",
+  "name": { "str": "prepared sample" },
+  "weight": "10 g",
+  "color": "brown",
+  "symbol": ",",
+  "description": "A naturis sample prepared for further analysis.",
+  "price_postapoc": "10 USD",
+  "material": ["flesh", "glass"],
+  "volume": "10 ml",
+  "melee_damage": { "bash": 1 }
+},
+{
+  "type": "ITEM",
+  "category": "spare_parts",
+  "id": "naturis_sample_prepared_apex",
+  "name": { "str": "prepared apex sample" },
+  "weight": "10 g",
+  "color": "brown",
+  "symbol": ",",
+  "description": "A naturis sample prepared for further analysis.",
+  "price_postapoc": "100 USD",
+  "material": ["flesh", "glass"],
+  "volume": "10 ml",
+  "melee_damage": { "bash": 1 }
+}
+  
+  
+]

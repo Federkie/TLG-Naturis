@@ -1,7 +1,7 @@
 [
   {
     "type": "snippet",
-    "//": "Test logs concerning experiments on naturis creatures.",
+    "//": "Test logs concerning experiments on naturis creatures and the seed meteorite.",
     "category": "lab_file_bio_naturis",
     "text": [
       {
@@ -15,6 +15,18 @@
       {
         "id": "lab_file_prime",
         "text": "The first attempt goes better than expected. The creature commissioned by our patron is developing as desired."
+      },
+      {
+        "id": "lab_file_prime_2",
+        "text": "Despite the greatest efforts, it is not possible to keep Primus in a stable phase. Further tests and trials are necessary, but no additional funding is being granted."
+      },
+      {
+        "id": "lab_file_meteorite",
+        "text": "Initial samples from the meteorite point to the presence of biologically active material within it. However, further tests are required to rule out the possibility that these are merely contaminated samples."
+      },
+      {
+        "id": "lab_file_fraptor",
+        "text": "Unlike their smaller relatives, forest raptors exhibit hardly any aggressive behavior. Some individual specimens even respond to attempts by their handlers to tame them. It remains to be determined whether they are suitable as beasts of burden or mounts."
       }
       
     ]

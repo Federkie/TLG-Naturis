@@ -14,7 +14,7 @@
     "material": ["steel", "glass"],
     "symbol": "G",
     "color": "white",
-    "qualities": [ ["RESEARCH", 1] ],
+    "qualities": [ ["RESEARCH", 2] ],
     "melee_damage": { "bash": 3 }
   },
     {
@@ -32,7 +32,7 @@
     "material": ["steel", "glass"],
     "symbol": "G",
     "color": "white",
-    "qualities": [ ["RESEARCH", 2] ],
+    "qualities": [ ["RESEARCH", 3] ],
     "melee_damage": { "bash": 3 }
   },
    {
@@ -53,6 +53,7 @@
     "use_action": { "type": "firestarter", "moves": 1000, "moves_slow": 25000, "need_sunlight": true },
     "flags": ["FIRESTARTER"]
   }
+  
   
   
   

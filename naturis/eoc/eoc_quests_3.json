@@ -68,6 +68,11 @@
     }]
   },
   {
+    "math": [
+      "u_skill_exp('research', 'format': 'percentage')+=15"
+    ]
+  },
+  {
     "u_consume_item": "creature_remnant",
     "count": 1
   }]

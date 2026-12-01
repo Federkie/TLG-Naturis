@@ -216,6 +216,10 @@
   "melee_dice_sides": 5,
   "melee_damage": [{ "damage_type": "cut", "amount": 1 }],
   "dodge": 3,
+  "regenerates": 5,
+  "regeneration_modifiers": [
+    ["critter_well_fed", 5]
+  ],
   "anger_triggers": ["HURT", "PLAYER_CLOSE", "STALK"],
   "placate_triggers": ["PLAYER_WEAK"],
   "families": ["prof_intro_biology", "prof_physiology", "prof_wp_mythic"],
@@ -228,9 +232,23 @@
     "feed": "The %s seems to like you!  It lets you pat its head and seems friendly."
   },
   "upgrades": { "age_grow": 30, "into": "mon_forest_raptor" },
+  "chat_topics": ["TALK_RAPTOR"],
   "special_attacks": [
     ["EAT_FOOD", 60],
     ["EAT_CARRION", 60],
+    {
+      "id": "raptor_idle_sound",
+      "type": "spell",
+      "spell_data": { "id": "raptor_idle_sound" },
+      "cooldown": 600,
+      "allow_no_target": true,
+      "monster_message": "",
+      "condition": {
+        "not": {
+          "u_has_effect": "shut_up"
+        }
+      }
+    },
     {
       "type": "leap",
       "cooldown": 15,
@@ -257,5 +275,5 @@
   "fear_triggers": ["FIRE", "SOUND", "PLAYER_CLOSE", "FRIEND_ATTACKED", "FRIEND_DIED", "HURT"],
   "scents_tracked": ["sc_fetid", "sc_human"],
   "flags": ["SEES", "HEARS", "SMELLS", "CLIMBS", "EATS", "PATH_AVOID_DANGER", "CORNERED_FIGHTER", "EATS", "HARDTOSHOOT"],
-  "armor": { "bash": 2, "cut": 8, "acid": 5, "bullet": 2 }
+  "armor": { "bash": 2, "cut": 5, "acid": 5, "bullet": 2 }
 }]

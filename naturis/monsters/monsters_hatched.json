@@ -464,7 +464,7 @@
       "food": ["DOGFOOD", "RAPTORFOOD"],
       "feed": "The %s seems to like you!  It lets you pat its head and seems friendly."
     },
-    "upgrades": { "age_grow": 15, "into": "mon_juvenile_forest_raptor" },
+    "upgrades": { "age_grow": 10, "into": "mon_juvenile_forest_raptor" },
     "special_attacks": [
       ["EAT_FOOD", 60],
       ["EAT_CARRION", 60],

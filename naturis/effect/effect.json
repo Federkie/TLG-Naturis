@@ -154,13 +154,19 @@
     "type": "effect_type",
     "id": "extra_spell",
     "name": ["Extra Spell"],
-    "desc": ["Your extra spell is unlocked."]
+    "desc": ["Your extra spell is unlocked."],
+    "removes_effects": [
+      "extra_spell_2"
+    ]
   },
   {
     "type": "effect_type",
     "id": "extra_spell_2",
     "name": ["Extra Spell plus"],
-    "desc": ["Your second extra spell is unlocked."]
+    "desc": ["Your second extra spell is unlocked."],
+    "removes_effects": [
+      "extra_spell"
+    ]
   },
   {
     "type": "effect_type",
@@ -172,7 +178,7 @@
     {
       "incoming_damage_mod": [
         { "type": "cut", "add": -8 },
-        { "type": "bash", "add": -2 },
+        { "type": "bash", "add": -4 },
         { "type": "stab", "add": -6 }
       ]
     }]
@@ -193,11 +199,8 @@
     "desc": ["Your martial art is unlocked."],
     "show_in_info": true,
     "base_mods": {
-      "speed_mod": [10]
-    },
-    "removes_effects": [
-      "pet_martial_art_defensive"
-    ]
+      "speed_mod": [20]
+    }
   },
   {
     "type": "effect_type",
@@ -209,13 +212,10 @@
     {
       "incoming_damage_mod": [
         { "type": "cut", "add": -2 },
-        { "type": "bash", "add": -1 },
-        { "type": "stab", "add": -1 }
+        { "type": "bash", "add": -2 },
+        { "type": "stab", "add": -2 }
       ]
-    }],
-    "removes_effects": [
-      "pet_martial_art"
-    ]
+    }]
   },
   {
     "type": "effect_type",
@@ -236,53 +236,59 @@
     }]
   },
   {
-  "type": "effect_type",
-  "id": "effect_destroyed_vial_upper",
-  "name": ["Destroeyed upper Vial"],
-  "desc": ["The upper of the phials is destroyed."],
-  "show_in_info": true,
-  "base_mods": {
-    "speed_mod": [-20]
+    "type": "effect_type",
+    "id": "effect_destroyed_vial_upper",
+    "name": ["Destroeyed upper Vial"],
+    "desc": ["The upper of the phials is destroyed."],
+    "show_in_info": true,
+    "base_mods": {
+      "speed_mod": [-20]
+    },
+    "enchantments": [
+    {
+      "incoming_damage_mod": [
+        { "type": "cut", "add": 3 },
+        { "type": "bash", "add": 3 },
+        { "type": "stab", "add": 3 }
+      ]
+    }]
   },
-  "enchantments": [
   {
-    "incoming_damage_mod": [
-      { "type": "cut", "add": -6 },
-      { "type": "bash", "add": -6 },
-      { "type": "stab", "add": -6 }
-    ]
-  }]
-},
-{
-  "type": "effect_type",
-  "id": "effect_destroyed_vial_middle",
-  "name": ["Destroeyed middle Vial"],
-  "desc": ["The middle of the phials is destroyed."],
-  "show_in_info": true,
-  "base_mods": {
-    "speed_mod": [-20]
-  }
-},
-{
-  "type": "effect_type",
-  "id": "effect_destroyed_vial_lower",
-  "name": ["Destroeyed lower Vial"],
-  "desc": ["The lower of the phials is destroyed."],
-  "show_in_info": true,
-  "base_mods": {
-    "speed_mod": [-10]
-  }
-},
+    "type": "effect_type",
+    "id": "effect_destroyed_vial_middle",
+    "name": ["Destroeyed middle Vial"],
+    "desc": ["The middle of the phials is destroyed."],
+    "show_in_info": true,
+    "base_mods": {
+      "speed_mod": [-20]
+    }
+  },
+  {
+    "type": "effect_type",
+    "id": "effect_destroyed_vial_lower",
+    "name": ["Destroeyed lower Vial"],
+    "desc": ["The lower of the phials is destroyed."],
+    "show_in_info": true,
+    "base_mods": {
+      "speed_mod": [-10]
+    }
+  },
   {
     "type": "effect_type",
     "id": "tamed_locker",
     "name": ["Tamed Locker"],
     "desc": ["You are already tamed."]
-  }
+  },
+  {
+  "type": "effect_type",
+  "id": "shut_up",
+  "name": ["Silence"],
+  "desc": ["You should be quiet."]
+}
   
   
   
   
   
-
+  
 ]

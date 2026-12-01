@@ -356,12 +356,13 @@
   {
     "name": "GROUP_APEX",
     "type": "monstergroup",
+    "//": "Low chance for the crystal seeder, becauso he can bash the cage and rampage the lab.",
     "monsters": [
-      { "monster": "mon_rapid_striker", "weight": 1 },
-      { "monster": "mon_forest_dragon", "weight": 1 },
-      { "monster": "mon_flying_fire", "weight": 1 },
-      { "monster": "mon_ice_former", "weight": 1 },
-      { "monster": "mon_beast_static", "weight": 1 },
+      { "monster": "mon_rapid_striker", "weight": 3 },
+      { "monster": "mon_forest_dragon", "weight": 3 },
+      { "monster": "mon_flying_fire", "weight": 3 },
+      { "monster": "mon_ice_former", "weight": 3 },
+      { "monster": "mon_beast_static", "weight": 3 },
       { "monster": "mon_crystal_seeder", "weight": 1 }
     ]
   },
@@ -390,7 +391,24 @@
       { "monster": "mon_ice_shadow", "weight": 1 },
       { "monster": "mon_otter_big", "weight": 1 }
     ]
-  }
+  },
+  {
+  "type": "monstergroup",
+  "name": "GROUP_SAFE",
+  "monsters": [
+    { "monster": "mon_fox_glow", "weight": 1 },
+    { "monster": "mon_rabbit_exploding", "weight": 1 }
+  ]
+},
+{
+  "name": "GROUP_TEST_ANIMALS",
+  "type": "monstergroup",
+  "monsters": [
+    { "monster": "mon_fox_glow", "weight": 5 },
+    { "monster": "mon_rabbit_exploding", "weight": 1 },
+    { "monster": "mon_fox_test", "weight": 1 }
+  ]
+}
   
   
   

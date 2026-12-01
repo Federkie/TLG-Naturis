@@ -375,7 +375,20 @@
     "color": "dark_gray",
     "use_action": { "type": "firestarter", "moves": 40, "moves_slow": 400 },
     "flags": ["FIRESTARTER", "REQUIRES_TINDER", "SINGLE_USE"]
-  }
+  },
+  {
+  "id": "heated_powder",
+  "type": "ITEM",
+  "category": "chems",
+  "name": { "str_sp": "glowing powder" },
+  "description": "A powder made from finely ground heated feathers.",
+  "weight": "1 mg",
+  "volume": "1 ml",
+  "price_postapoc": "10 cent",
+  "material": ["powder_nonflam"],
+  "symbol": "*",
+  "color": "dark_gray"
+}
   
   
 ]

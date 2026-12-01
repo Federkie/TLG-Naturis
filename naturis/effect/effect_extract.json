@@ -47,7 +47,7 @@
     "type": "effect_type",
     "id": "effect_speed_extract",
     "name": ["dormant seed extract"],
-    "desc": ["You drank the strange potion."],
+    "desc": ["You drank the strange extract."],
     "apply_message": "You feel refreshed and energetic.",
     "remove_message": "The hyped-up feeling fades, and you feel like you did before.",
     "rating": "good",
@@ -68,7 +68,7 @@
     "max_duration": "35 minutes",
     "max_intensity": 1,
     "base_mods": {
-      "dex_mod": [2]
+      "per_mod": [2]
     },
     "flags": ["ENHANCED_VISION"]
   },
@@ -110,7 +110,25 @@
         { "value": "STAMINA_REGEN_MOD", "add": 2.0 }
       ]
     }]
-  }
+  },
+  {
+  "type": "effect_type",
+  "id": "effect_thermal_extract",
+  "name": ["thermally stimulated"],
+  "desc": ["Your body is better protected against cold temperatures."],
+  "rating": "good",
+  "max_duration": "3 hours",
+  "enchantments": [
+    {
+      "values": [
+        {
+          "value": "CLIMATE_CONTROL_HEAT",
+          "add": 15
+        }
+      ]
+    }
+  ]
+}
   
   
 ]

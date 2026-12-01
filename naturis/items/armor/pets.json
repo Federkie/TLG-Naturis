@@ -1,5 +1,5 @@
 [
-    {
+  {
     "type": "ITEM",
     "subtypes": ["PET_ARMOR"],
     "id": "leather_armor_raptor",
@@ -18,7 +18,7 @@
     "volume": "145 L",
     "material_thickness": 6
   },
-   {
+  {
     "type": "ITEM",
     "subtypes": ["PET_ARMOR"],
     "id": "iron_armor_raptor",
@@ -40,36 +40,85 @@
   {
     "id": "saddlebag_raptor",
     "type": "ITEM",
-    "subtypes": [ "ARMOR" ],
+    "subtypes": ["ARMOR"],
     "name": { "str": "raptor saddle bags", "str_pl": "pairs of raptor saddle bags" },
     "description": "A pair of covered pouches laid across the back of a raptor behind the saddle.",
     "weight": "800 g",
     "volume": "6500 ml",
     "price_postapoc": "5 USD",
-    "material": [ "leather" ],
+    "material": ["leather"],
     "symbol": "[",
     "looks_like": "dump_pouch",
     "color": "green",
     "warmth": 10,
     "material_thickness": 2,
-    "flags": [ "BELTED", "WATER_FRIENDLY" ],
+    "flags": ["BELTED", "WATER_FRIENDLY"],
     "pocket_data": [
-      {
-        "pocket_type": "CONTAINER",
-        "max_contains_volume": "14 L",
-        "max_contains_weight": "19 kg",
-        "max_item_length": "60 cm",
-        "moves": 200
-      },
-      {
-        "pocket_type": "CONTAINER",
-        "max_contains_volume": "14 L",
-        "max_contains_weight": "19 kg",
-        "max_item_length": "60 cm",
-        "moves": 200
-      }
-    ],
-    "armor": [ { "encumbrance": 28, "coverage": 45, "covers": [ "hand_l", "hand_r" ] } ]
+    {
+      "pocket_type": "CONTAINER",
+      "max_contains_volume": "14 L",
+      "max_contains_weight": "19 kg",
+      "max_item_length": "60 cm",
+      "moves": 200
+    },
+    {
+      "pocket_type": "CONTAINER",
+      "max_contains_volume": "14 L",
+      "max_contains_weight": "19 kg",
+      "max_item_length": "60 cm",
+      "moves": 200
+    }],
+    "armor": [{ "encumbrance": 28, "coverage": 45, "covers": ["hand_l", "hand_r"] }]
+  },
+  {
+    "type": "ITEM",
+    "subtypes": ["PET_ARMOR"],
+    "id": "leather_armor_fox",
+    "symbol": "[",
+    "max_pet_vol": "50 L",
+    "min_pet_vol": "4000 ml",
+    "pet_bodytype": "dog",
+    "flags": ["IS_PET_ARMOR"],
+    "color": "green",
+    "name": { "str": "leather fox armor" },
+    "description": "A leather harness for a fox. The fabric lining provides better padding and greater comfort for the animal wearing it.",
+    "price_postapoc": "5 USD",
+    "material": ["cotton", "leather"],
+    "weight": "550 g",
+    "volume": "450 ml",
+    "material_thickness": 2
+  },
+  {
+    "id": "saddlebag_fox",
+    "type": "ITEM",
+    "subtypes": ["ARMOR"],
+    "name": { "str": "fox back bags", "str_pl": "pairs of fox back bags" },
+    "description": "A pair of covered pouches laid across the back of a fox.",
+    "weight": "60 g",
+    "volume": "250 ml",
+    "price_postapoc": "1 USD",
+    "material": ["leather"],
+    "symbol": "[",
+    "looks_like": "legpouch",
+    "color": "green",
+    "warmth": 10,
+    "material_thickness": 2,
+    "flags": ["BELTED", "WATER_FRIENDLY"],
+    "pocket_data": [
+    {
+      "pocket_type": "CONTAINER",
+      "max_contains_volume": "240 ml",
+      "max_contains_weight": "2 kg",
+      "max_item_length": "240 mm",
+      "moves": 200
+    },
+    {
+      "pocket_type": "CONTAINER",
+      "max_contains_volume": "240 ml",
+      "max_contains_weight": "2 kg",
+      "max_item_length": "240 mm",
+      "moves": 200
+    }]
   }
   
   

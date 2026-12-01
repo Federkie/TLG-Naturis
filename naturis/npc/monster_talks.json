@@ -1,18 +1,141 @@
 [
+{
+  "type": "talk_topic",
+  "id": "TALK_RAPTOR",
+  "dynamic_line": "Your raptor watches you attentively.",
+  "responses": [
   {
-    "id": ["TALK_RAPTOR"],
-    "type": "talk_topic",
-    "dynamic_line": [
-      "The raptor stares at you intently, as if he wants to understand you.",
-      "The raptor nudges you with his beack, as if to let you know that he understands you.",
-      "The raptor pricks up its pointed ears attentively."
-    ],
-    "responses": [
+    "text": "Stop making so much noise.",
+    "effect": [
     {
-      "text": "You feel a bit embarrassed because you tried to talk to an animal ...",
-      "topic": "TALK_DONE"
-    }]
-  }
-  
-  
-]
+      "npc_add_effect": "shut_up",
+      "duration": 3600
+    }],
+    "topic": "TALK_DONE"
+  },
+  {
+    "text": "Let's practice our combat coordination.",
+    "condition": {
+      "u_has_proficiency": "prof_raptor_care"
+    },
+    "topic": "TALK_RAPTOR_TRAINING"
+  },
+  {
+    "text": "All good, big guy.",
+    "topic": "TALK_DONE"
+  }]
+},
+{
+  "type": "talk_topic",
+  "id": "TALK_RAPTOR_TRAINING",
+  "dynamic_line": "Let's try out a few new tricks.",
+  "responses": [
+  {
+    "text": "Offensive combat training.",
+    "effect": [
+    {
+      "npc_lose_effect": "pet_martial_art_defensive"
+    },
+    {
+      "npc_add_effect": "pet_martial_art",
+      "duration": "PERMANENT"
+    }],
+    "topic": "TALK_RAPTOR_TRAINING_SUCCESS"
+  },
+  {
+    "text": "Defensive combat training.",
+    "effect": [
+    {
+      "npc_lose_effect": "pet_martial_art"
+    },
+    {
+      "npc_add_effect": "pet_martial_art_defensive",
+      "duration": "PERMANENT"
+    }],
+    "topic": "TALK_RAPTOR_TRAINING_SUCCESS"
+  },
+  {
+    "text": "Everything is fine.",
+    "topic": "TALK_DONE"
+  }]
+},
+{
+  "type": "talk_topic",
+  "id": "TALK_RAPTOR_TRAINING_SUCCESS",
+  "dynamic_line": "Your raptor carefully follows your commands and adapts its combat method.",
+  "responses": [
+  {
+    "text": "Good boy. Let's go.",
+    "topic": "TALK_DONE"
+  }]
+},
+{
+  "type": "talk_topic",
+  "id": "TALK_RAPTOR_EXPANDED",
+  "dynamic_line": "Your raptor watches you attentively.",
+  "responses": [
+  {
+    "text": "Stop making so much noise.",
+    "effect": [
+    {
+      "npc_add_effect": "shut_up",
+      "duration": 3600
+    }],
+    "topic": "TALK_DONE"
+  },
+  {
+    "text": "Let’s unlock your full potential.",
+    "condition": {
+      "u_has_proficiency": "prof_raptor_care_enhanced"
+    },
+    "topic": "TALK_RAPTOR_TRAINING_SPELLS"
+  },
+  {
+    "text": "Maybe another time.",
+    "topic": "TALK_DONE"
+  }]
+},
+{
+  "type": "talk_topic",
+  "id": "TALK_RAPTOR_TRAINING_SPELLS",
+  "dynamic_line": "Let's try out a few new tricks.",
+  "responses": [
+  {
+    "text": "Extended offensive attack.",
+    "effect": [
+    {
+      "npc_lose_effect": "extra_spell_2"
+    },
+    {
+      "npc_add_effect": "extra_spell",
+      "duration": "PERMANENT"
+    }],
+    "topic": "TALK_RAPTOR_TRAINING_SPELL_SUCCESS"
+  },
+  {
+    "text": "Extended defensive attack.",
+    "effect": [
+    {
+      "npc_lose_effect": "extra_spell"
+    },
+    {
+      "npc_add_effect": "extra_spell_2",
+      "duration": "PERMANENT"
+    }],
+    "topic": "TALK_RAPTOR_TRAINING_SPELL_SUCCESS"
+  },
+  {
+    "text": "Everything is fine.",
+    "topic": "TALK_DONE"
+  }]
+},
+{
+  "type": "talk_topic",
+  "id": "TALK_RAPTOR_TRAINING_SPELL_SUCCESS",
+  "dynamic_line": "Your raptor carefully follows your commands and adapts its combat method.",
+  "responses": [
+  {
+    "text": "Good boy. Let's go.",
+    "topic": "TALK_DONE"
+  }]
+}]

@@ -19,11 +19,11 @@
       "items": {
         "q": [
           { "item": "NC_ARSONIST_STOCK", "chance": 5, "repeat": [0, 2] },
-          { "item": "vfw_tools", "chance": 5, "repeat": [1, 3] },
-          { "item": "homeguns", "chance": 15, "repeat": [2, 4] }, { "item": "oa_ig_rd_electronic_trash", "chance": 60, "repeat": [5, 8] },
+          { "item": "vfw_tools", "chance": 5, "repeat": [1, 2] },
+          { "item": "homeguns", "chance": 15, "repeat": [1, 2] }, { "item": "oa_ig_rd_electronic_trash", "chance": 60, "repeat": [5, 8] },
           { "item": "oa_ig_rd_metal_trash", "chance": 60, "repeat": [5, 8] },
-          { "item": "mansion_guns", "chance": 20, "repeat": [2, 5] },
-          { "item": "hospital_bed", "chance": 30, "repeat": [3, 5] }
+          { "item": "mansion_guns", "chance": 20, "repeat": [1, 2] },
+          { "item": "hospital_bed", "chance": 30, "repeat": [1, 3] }
         ]
       }
     }
@@ -91,10 +91,10 @@
         "q": [
           { "item": "recycle_aluminum", "chance": 15, "repeat": [3, 6] },
           { "item": "monster_weapons", "chance": 5, "repeat": [1, 3] },
-          { "item": "recycle_glass", "chance": 25, "repeat": [2, 4] }, { "item": "recycle_electronic", "chance": 60, "repeat": [5, 8] },
-          { "item": "stripclub_dirty", "chance": 60, "repeat": [5, 8] },
+          { "item": "recycle_glass", "chance": 25, "repeat": [2, 4] }, { "item": "recycle_electronic", "chance": 60, "repeat": [2, 4] },
+          { "item": "stripclub_dirty", "chance": 60, "repeat": [2, 4] },
           { "item": "recycle_plastic", "chance": 20, "repeat": [2, 5] },
-          { "item": "steel_mill_mill", "chance": 30, "repeat": [3, 5] }
+          { "item": "steel_mill_mill", "chance": 30, "repeat": [2, 3] }
         ]
       }
     }
@@ -118,12 +118,12 @@
       ],
       "items": {
         "q": [
-          { "item": "recycle_battery", "chance": 15, "repeat": [3, 5] },
-          { "item": "vfw_tools", "chance": 5, "repeat": [1, 3] },
+          { "item": "recycle_battery", "chance": 15, "repeat": [1, 5] },
+          { "item": "vfw_tools", "chance": 5, "repeat": [1, 2] },
           { "item": "recycle_copper", "chance": 15, "repeat": [2, 4] }, { "item": "recycle_paper", "chance": 30, "repeat": [5, 8] },
           { "item": "recycle_iron", "chance": 40, "repeat": [5, 8] },
-          { "item": "mansion_guns", "chance": 20, "repeat": [2, 5] },
-          { "item": "steel_mill_mill", "chance": 30, "repeat": [3, 5] }
+          { "item": "mansion_guns", "chance": 20, "repeat": [2, 3] },
+          { "item": "steel_mill_mill", "chance": 30, "repeat": [1, 5] }
         ]
       }
     }
@@ -150,9 +150,9 @@
           { "item": "recycle_steel", "chance": 15, "repeat": [0, 2] },
           { "item": "monster_weapons", "chance": 5, "repeat": [1, 3] },
           { "item": "subway", "chance": 15, "repeat": [2, 4] }, { "item": "recycle_electronic", "chance": 60, "repeat": [5, 8] },
-          { "item": "stripclub_dirty", "chance": 60, "repeat": [5, 8] },
+          { "item": "stripclub_dirty", "chance": 60, "repeat": [1, 8] },
           { "item": "cavern", "chance": 20, "repeat": [2, 5] },
-          { "item": "steel_mill_mill", "chance": 30, "repeat": [3, 5] }
+          { "item": "steel_mill_mill", "chance": 30, "repeat": [1, 5] }
         ]
       }
     }

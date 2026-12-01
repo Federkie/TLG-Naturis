@@ -401,7 +401,7 @@
   "effect": [
     {
       "math": [
-        "u_proficiency('prof_raptor_care_enhaned') += 600"
+        "u_proficiency('prof_raptor_care_enhanced') += 600"
       ]
     },
     {
@@ -412,6 +412,40 @@
       "u_message": "You and your raptor are learning to fight together."
     }
   ]
+},
+{
+  "type": "effect_on_condition",
+  "id": "EOC_RAPTOR_PROF_UNLOCK",
+  "eoc_type": "EVENT",
+  "required_event": "gains_proficiency",
+  "condition": {
+    "compare_string": [
+      "prof_raptor_care",
+      { "context_val": "proficiency" }
+    ]
+  },
+  "effect": {
+    "u_message": "You have unlocked Raptor Care! You and your raptor have developed a strong bond, allowing you to teach it new combat techniques.",
+    "type": "good",
+    "popup": true
+  }
+},
+{
+  "type": "effect_on_condition",
+  "id": "EOC_RAPTOR_PROF_UNLOCK_2",
+  "eoc_type": "EVENT",
+  "required_event": "gains_proficiency",
+  "condition": {
+    "compare_string": [
+      "prof_raptor_care_enhanced",
+      { "context_val": "proficiency" }
+    ]
+  },
+  "effect": {
+    "u_message": "You have unlocked Raptor Care! You and your raptor know each other very well now, and you can teach it new tricks.",
+    "type": "good",
+    "popup": true
+  }
 }
   
   

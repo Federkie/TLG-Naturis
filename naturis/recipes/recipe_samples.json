@@ -2,6 +2,124 @@
   {
     "type": "recipe",
     "activity_level": "NO_EXERCISE",
+    "result": "naturis_sample_prepared_small",
+    "category": "CC_RESEARCH",
+    "subcategory": "CSC_RESEARCH_ANALYSIS",
+    "time": "30 m",
+    "autolearn": true,
+    "difficulty": 2,
+    "skill_used": "research",
+    "flags": ["BLIND_HARD"],
+    "proficiencies": [
+    {
+      "proficiency": "prof_sample_preparation",
+      "required": false,
+      "time_multiplier": 2.0,
+      "skill_penalty": 3.0
+    }],
+    "qualities": [{ "id": "RESEARCH", "level": 1 }, { "id": "CUT_FINE", "level": 1 }],
+    "components": [
+      [
+        ["test_tube", 1], 
+        ["jar_glass_sealed", 1]
+      ],
+      [
+        ["detergent", 3]
+      ],
+      [
+        ["naturis_sample_small", 1],
+        ["naturis_sample_small_pres", 1]
+      ],
+      [
+        ["gloves_rubber", 1],
+        ["gloves_medical", 1]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "activity_level": "NO_EXERCISE",
+    "result": "naturis_sample_prepared",
+    "category": "CC_RESEARCH",
+    "subcategory": "CSC_RESEARCH_ANALYSIS",
+    "time": "45 m",
+    "autolearn": [
+      ["research", 4]
+    ],
+    "difficulty": 4,
+    "skill_used": "research",
+    "flags": ["BLIND_HARD"],
+    "proficiencies": [
+    {
+      "proficiency": "prof_sample_preparation",
+      "required": false,
+      "time_multiplier": 2.0,
+      "skill_penalty": 4.0
+    }],
+    "qualities": [{ "id": "RESEARCH", "level": 1 }, { "id": "CUT_FINE", "level": 2 }],
+    "components": [
+      [
+        ["test_tube", 1],
+        ["jar_glass_sealed", 1]
+      ],
+      [
+        ["detergent", 4]
+      ],
+      [
+        ["naturis_sample_normal", 1],
+        ["naturis_sample_normal_pres", 1]
+      ],
+      [
+        ["gloves_rubber", 1],
+        ["gloves_medical", 1]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "activity_level": "NO_EXERCISE",
+    "result": "naturis_sample_prepared_apex",
+    "category": "CC_RESEARCH",
+    "subcategory": "CSC_RESEARCH_ANALYSIS",
+    "time": "55 m",
+    "autolearn": [
+      ["research", 6]
+    ],
+    "difficulty": 6,
+    "skill_used": "research",
+    "flags": ["BLIND_HARD"],
+    "proficiencies": [
+    {
+      "proficiency": "prof_sample_preparation",
+      "required": false,
+      "time_multiplier": 2.0,
+      "skill_penalty": 5.0
+    }],
+    "qualities": [{ "id": "RESEARCH", "level": 2 }, { "id": "CUT_FINE", "level": 2 }],
+    "components": [
+      [
+        ["test_tube", 1]
+      ],
+      [
+        ["detergent", 6]
+      ],
+      [
+        ["forest_pearl", 1],
+        ["stone_frozen", 1],
+        ["tongue_split", 1],
+        ["plate_static", 1],
+        ["fire_pearl", 1],
+        ["crystal_structural", 1]
+      ],
+      [
+        ["gloves_rubber", 1],
+        ["gloves_medical", 1]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "activity_level": "NO_EXERCISE",
     "result": "naturis_sample_small_pres",
     "category": "CC_CHEM",
     "subcategory": "CSC_CHEM_SAMPLES",

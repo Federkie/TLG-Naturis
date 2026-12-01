@@ -114,7 +114,7 @@
     ],
     "palettes": ["naturis_lab_palette"],
     "items": {
-      "U": [{ "item": "NC_DOCTOR_coat", "chance": 70, "repeat": [1, 3] }, { "item": "NC_DOCTOR_misc", "chance": 70, "repeat": [1, 3] }]
+      "U": [{ "item": "NC_DOCTOR_coat", "chance": 70, "repeat": [1, 3] }, { "item": "NC_DOCTOR_misc", "chance": 10, "repeat": [1, 3] }]
     }
   }
 },
@@ -212,7 +212,7 @@
     "rows": [
       "yh..hy",
       "h....h",
-      "h.ff.h",
+      "..ff..",
       "h..2.h",
       "yh..hy",
       "Y....."
@@ -237,12 +237,16 @@
       "...B.."
     ],
     "palettes": ["raptor_lab_palette"],
+        "place_item": [
+      { "item": "pickaxe", "x": 3, "y": 1, "chance": 30 }
+    ],
     "items": {
       "q": [
         { "item": "raptor_hatching_tools", "chance": 30 },
-        { "item": "supplies_samples_lab", "chance": 40 },
-        { "item": "tools_science", "chance": 40 },
+        { "item": "supplies_samples_lab", "chance": 10 },
+        { "item": "tools_science", "chance": 20 },
         { "item": "science", "chance": 30 },
+        { "item": "SUS_welding_gear", "chance": 15 },
         { "item": "raptor_hatching_samples_pres", "chance": 20 },
         { "item": "cleaning", "chance": 40, "repeat": [1, 3] }
       ]
