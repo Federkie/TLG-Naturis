@@ -5,7 +5,7 @@
   "name": "<color_green>Naturis</color>",
   "authors": ["Federkie"],
   "description": "Expands the natural component with new creatures, hunting mechanics, pets and recipes.",
-  "version": "1.0",
+  "version": "1.02",
   "category": "content",
   "dependencies": ["tlg"]
 }
