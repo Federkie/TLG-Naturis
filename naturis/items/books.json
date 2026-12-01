@@ -141,7 +141,7 @@
     "description": ".",
     "required_level": 0,
     "max_level": 3,
-    "intelligence": 7,
+    "intelligence": 8,
     "time": "30 m",
     "read_skill": "research",
     "read_fun": -1
@@ -158,7 +158,7 @@
   "description": ".",
   "required_level": 4,
   "max_level": 7,
-  "intelligence": 7,
+  "intelligence": 10,
   "time": "45 m",
   "read_skill": "research",
   "read_fun": -2
@@ -175,7 +175,7 @@
   "description": ".",
   "required_level": 8,
   "max_level": 10,
-  "intelligence": 9,
+  "intelligence": 12,
   "time": "55 m",
   "read_skill": "research",
   "read_fun": -2

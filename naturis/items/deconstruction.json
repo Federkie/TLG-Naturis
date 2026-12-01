@@ -149,7 +149,6 @@
     "result": "crystal_seed_spent",
     "type": "uncraft",
     "activity_level": "LIGHT_EXERCISE",
-    "skill_used": "fabrication",
     "difficulty": 1,
     "time": "10 s",
     "qualities": [{ "id": "HAMMER", "level": 1 }],
@@ -160,33 +159,164 @@
     ]
   },
   {
-  "result": "crystal_chunk",
-  "type": "uncraft",
-  "activity_level": "LIGHT_EXERCISE",
-  "skill_used": "fabrication",
-  "difficulty": 1,
-  "time": "30 s",
-  "qualities": [{ "id": "HAMMER", "level": 2 }],
-  "components": [
-    [
-      ["shard_crystal", 8]
+    "result": "crystal_chunk",
+    "type": "uncraft",
+    "activity_level": "LIGHT_EXERCISE",
+    "difficulty": 1,
+    "time": "30 s",
+    "qualities": [{ "id": "HAMMER", "level": 2 }],
+    "components": [
+      [
+        ["shard_crystal", 8]
+      ]
     ]
-  ]
-},
-{
-  "result": "crystal_seed",
-  "type": "uncraft",
-  "activity_level": "LIGHT_EXERCISE",
-  "skill_used": "fabrication",
-  "difficulty": 1,
-  "time": "10 s",
-  "qualities": [{ "id": "HAMMER", "level": 1 }],
-  "components": [
-    [
-      ["shard_crystal", 2]
+  },
+  {
+    "result": "crystal_seed",
+    "type": "uncraft",
+    "activity_level": "LIGHT_EXERCISE",
+    "difficulty": 1,
+    "time": "10 s",
+    "qualities": [{ "id": "HAMMER", "level": 1 }],
+    "components": [
+      [
+        ["shard_crystal", 2]
+      ]
     ]
-  ]
-}
+  },
+  {
+    "result": "pet_stimulator",
+    "type": "uncraft",
+    "activity_level": "LIGHT_EXERCISE",
+    "difficulty": 1,
+    "time": "10 s",
+    "components": [
+      [
+        ["syringe", 1]
+      ]
+    ]
+  },
+  {
+    "result": "pet_stimulator_enhanced",
+    "type": "uncraft",
+    "activity_level": "LIGHT_EXERCISE",
+    "difficulty": 1,
+    "time": "10 s",
+    "components": [
+      [
+        ["syringe", 1]
+      ]
+    ]
+  },
+  {
+    "result": "pet_stimulator_profi",
+    "type": "uncraft",
+    "activity_level": "LIGHT_EXERCISE",
+    "difficulty": 1,
+    "time": "10 s",
+    "components": [
+      [
+        ["syringe", 1]
+      ]
+    ]
+  },
+  {
+    "result": "praptor_mutator",
+    "type": "uncraft",
+    "activity_level": "LIGHT_EXERCISE",
+    "difficulty": 1,
+    "time": "10 s",
+    "components": [
+      [
+        ["syringe", 1]
+      ]
+    ]
+  },
+  {
+    "type": "uncraft",
+    "activity_level": "MODERATE_EXERCISE",
+    "result": "compbow_raptor",
+    "time": "45 s",
+    "components": [
+      [
+        ["splinter", 2]
+      ],
+      [
+        ["string_36", 2]
+      ],
+      [
+        ["raptor_tendon", 1]
+      ]
+    ]
+  },
+  {
+    "type": "uncraft",
+    "activity_level": "MODERATE_EXERCISE",
+    "result": "staff_modular",
+    "skill_used": "fabrication",
+    "time": "45 s",
+    "components": [
+      [
+        ["pipe", 2]
+      ],
+      [
+        ["nuts_bolts", 3]
+      ],
+      [
+        ["scrap", 8]
+      ]
+    ]
+  },
+  {
+    "type": "uncraft",
+    "activity_level": "MODERATE_EXERCISE",
+    "result": "sword_burning_off",
+    "skill_used": "fabrication",
+    "time": "6 m",
+    "qualities": [{ "id": "SCREW", "level": 1 }],
+    "components": [
+      [
+        ["blade_scythe", 1]
+      ],
+      [
+        ["spray_can", 1]
+      ],
+      [
+        ["pipe", 1]
+      ],
+      [
+        ["hose", 1]
+      ]
+    ]
+  },
+  {
+    "type": "uncraft",
+    "activity_level": "LIGHT_EXERCISE",
+    "result": "arrow_wood_crystal",
+    "time": "15 s",
+    "components": [
+      [
+        ["splinter", 1]
+      ],
+      [
+        ["shard_crystal", 1]
+      ]
+    ]
+  },
+  {
+    "result": "chipped_ice",
+    "type": "uncraft",
+    "activity_level": "LIGHT_EXERCISE",
+    "difficulty": 1,
+    "time": "10 s",
+    "qualities": [{ "id": "HAMMER", "level": 2 }],
+    "components": [
+      [
+        ["shard_ice", 3]
+      ]
+    ]
+  }
+  
   
   
   

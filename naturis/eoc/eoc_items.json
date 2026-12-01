@@ -13,54 +13,6 @@
   },
   {
     "type": "effect_on_condition",
-    "id": "EOC_MARTIAL_ART_PET_DEF",
-    "effect": [
-    {
-      "u_cast_spell": {
-        "id": "martial_art_pet_def",
-        "message": "You teach your raptor a new defensive combat technique."
-      },
-      "targeted": true
-    }]
-  },
-  {
-    "type": "effect_on_condition",
-    "id": "EOC_MARTIAL_ART_PET",
-    "effect": [
-    {
-      "u_cast_spell": {
-        "id": "martial_art_pet",
-        "message": "You teach your raptor a new combat technique."
-      },
-      "targeted": true
-    }]
-  },
-  {
-    "type": "effect_on_condition",
-    "id": "EOC_PET_EXTRA_UNLOCK_2",
-    "effect": [
-    {
-      "u_cast_spell": {
-        "id": "pet_extra_unlock_2",
-        "message": "You inject the solution into your raptor and he learns a new attack!"
-      },
-      "targeted": true
-    }]
-  },
-  {
-    "type": "effect_on_condition",
-    "id": "EOC_PET_EXTRA_UNLOCK",
-    "effect": [
-    {
-      "u_cast_spell": {
-        "id": "pet_extra_unlock",
-        "message": "You inject the solution into your raptor and he learns a new attack!"
-      },
-      "targeted": true
-    }]
-  },
-  {
-    "type": "effect_on_condition",
     "id": "EOC_PET_MUTATOR_STATIC",
     "effect": [
     {
@@ -137,7 +89,7 @@
     "effect": [
     {
       "u_cast_spell": {
-        "id": "heal_pet",
+        "id": "heal_pet_3",
         "message": "You inject the solution into your raptor and his wounds are beginning to close!"
       },
       "targeted": true
@@ -149,7 +101,7 @@
     "effect": [
     {
       "u_cast_spell": {
-        "id": "heal_pet",
+        "id": "heal_pet_2",
         "message": "You inject the solution into your raptor and his wounds are beginning to close!"
       },
       "targeted": true

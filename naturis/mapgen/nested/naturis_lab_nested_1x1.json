@@ -37,7 +37,7 @@
       ],
       "palettes": ["naturis_lab_palette"],
       "items": {
-        "b": [{ "item": "exotic_books", "chance": 20, "repeat": [1, 3] }]
+        "b": [{ "item": "exotic_books", "chance": 20, "repeat": [1, 2] }]
       }
     }
   },
@@ -51,7 +51,7 @@
       ],
       "palettes": ["naturis_lab_palette"],
       "items": {
-        "b": [{ "item": "naturis_books_normal", "chance": 40, "repeat": [1, 3] }]
+        "b": [{ "item": "naturis_books_normal", "chance": 20, "repeat": [1, 3] }]
       }
     }
   },
@@ -65,7 +65,7 @@
       ],
       "palettes": ["naturis_lab_palette"],
       "items": {
-        "b": [{ "item": "naturis_books_exotic", "chance": 30, "repeat": [1, 3] }]
+        "b": [{ "item": "naturis_books_exotic", "chance": 20, "repeat": [1, 3] }]
       }
     }
   },
@@ -79,7 +79,7 @@
       ],
       "palettes": ["raptor_lab_palette"],
       "items": {
-        "U": [{ "item": "raptor_taming", "chance": 40, "repeat": [1, 3] }]
+        "U": [{ "item": "raptor_taming", "chance": 50, "repeat": [1, 3] }]
       }
     }
   },
@@ -150,7 +150,31 @@
       "palettes": ["raptor_lab_palette"],
       "place_loot": [{ "group": "raptor_trainer_corpse", "x": [1], "y": [1], "chance": 70 }]
     }
+  },
+  {
+  "type": "mapgen",
+  "nested_mapgen_id": "entrance_apex_1x1",
+  "object": {
+    "mapgensize": [1, 1],
+    "rows": [
+      "."
+    ],
+    "palettes": ["naturis_lab_palette"],
+    "place_monster": [{ "group": "GROUP_APEX", "x": [1], "y": [1] }]
   }
+},
+{
+  "type": "mapgen",
+  "nested_mapgen_id": "entrance_elite_1x1",
+  "object": {
+    "mapgensize": [1, 1],
+    "rows": [
+      "."
+    ],
+    "palettes": ["naturis_lab_palette"],
+    "place_monster": [{ "group": "GROUP_ELITE", "x": [1], "y": [1] }]
+  }
+}
   
   
   

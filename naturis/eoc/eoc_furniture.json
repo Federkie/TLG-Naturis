@@ -1,0 +1,96 @@
+[
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_CAGE_MENU",
+    "effect": [
+    {
+      "run_eoc_selector": [
+        "EOC_RELEASE_CREATURE",
+        "EOC_KILL_CREATURE"
+      ],
+      "names": [
+        "Release the Creature",
+        "Euthanize the Creature"
+      ],
+      "title": "What do you want to do?",
+      "allow_cancel": true
+    }]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_RELEASE_CREATURE",
+    "effect": [
+    {
+      "weighted_list_eocs": [
+        ["EOC_RELEASE_CREATURE_PET", 2],
+        ["EOC_RELEASE_CREATURE_HOSTILE", 1]
+      ]
+    }]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_RELEASE_CREATURE_PET",
+    "effect": [
+    {
+      "u_cast_spell": {
+        "id": "release_pet",
+        "message": "You set the creature free."
+      },
+      "targeted": true
+    },
+    {
+      "u_transform_radius": 0,
+      "ter_furn_transform": "CAGE_EMPTY",
+      "target_var": {
+        "context_val": "pos"
+      }
+    }]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_RELEASE_CREATURE_HOSTILE",
+    "effect": [
+    {
+      "u_cast_spell": {
+        "id": "release_hostile",
+        "message": "You set the creature free."
+      },
+      "targeted": true
+    },
+    {
+      "u_transform_radius": 0,
+      "ter_furn_transform": "CAGE_EMPTY",
+      "target_var": {
+        "context_val": "pos"
+      }
+    }]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_KILL_CREATURE",
+    "effect": [
+    {
+      "message": "You euthanize the creature."
+    },
+    {
+      "u_transform_radius": 0,
+      "ter_furn_transform": "CAGE_EMPTY",
+      "target_var": {
+        "context_val": "pos"
+      }
+    }]
+  },
+  {
+    "type": "ter_furn_transform",
+    "id": "CAGE_EMPTY",
+    "furniture": [
+    {
+      "result": "f_creature_cage_empty",
+      "valid_furniture": [
+        "f_creature_cage"
+      ]
+    }]
+  }
+  
+  
+]

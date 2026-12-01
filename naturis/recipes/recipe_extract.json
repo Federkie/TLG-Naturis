@@ -123,7 +123,39 @@
         ["water_clean", 1]
       ]
     ]
-  }
+  },
+  {
+  "type": "recipe",
+  "activity_level": "NO_EXERCISE",
+  "result": "thermal_extract",
+  "category": "CC_CHEM",
+  "subcategory": "CSC_CHEM_EXTRACTS",
+  "skill_used": "cooking",
+  "proficiencies": [{ "proficiency": "prof_biological_extraction" }],
+  "time": " 5 m",
+  "autolearn": [
+    ["research", 3]
+  ],
+  "book_learn": [
+    ["alternative_medicine", 3]
+  ],
+  "qualities": [{ "id": "CUT", "level": 1 }, { "id": "SIEVE", "level": 1 }, { "id": "CONTAIN", "level": 1 }],
+  "tools": [
+    [
+      ["surface_heat", 20, "LIST"]
+    ]
+  ],
+  "flags": ["BLIND_HARD", "NO_MORALE_OK"],
+  "components": [
+    [
+      ["heated_powder", 8]
+    ],
+    [
+      ["water", 1],
+      ["water_clean", 1]
+    ]
+  ]
+}
   
   
   

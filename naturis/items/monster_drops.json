@@ -79,6 +79,7 @@
       "str": "curved bone"
     },
     "description": "A long, curved bone that tapers to a point at the front.",
+    "looks_like": "bone",
     "weight": "310 g",
     "volume": "340 ml",
     "longest_side": "62 cm",
@@ -253,9 +254,7 @@
   },
   {
     "type": "ITEM",
-    "subtypes": [
-      "TOOL"
-    ],
+    "subtypes": [ "TOOL" ],
     "id": "feather_burning",
     "category": "spare_parts",
     "price": "10 USD",
@@ -504,6 +503,7 @@
       "str": "frozen bone"
     },
     "description": "A bone riddled with thick cracks, held together only by steel-hard ice.",
+    "looks_like": "bone",
     "weight": "410 g",
     "volume": "340 ml",
     "longest_side": "58 cm",
@@ -535,6 +535,7 @@
       "str": "charged stinger"
     },
     "description": "The electrically charged tail tip of a static beast.",
+    "looks_like": "bee_sting",
     "weight": "340 g",
     "to_hit": -1,
     "color": "white",
@@ -565,6 +566,7 @@
       "str": "durable leather"
     },
     "description": "Very tough, slightly bluish leather that once protected the body of a static beast from the elements.",
+    "looks_like": "leather_sheet",
     "price_postapoc": "25 USD",
     "material": [
       "leather"
@@ -604,6 +606,7 @@
       "str": "tail tip"
     },
     "description": "A sharp tail tip, dangerous even without further processing.",
+    "looks_like": "bee_sting",
     "weight": "440 g",
     "to_hit": -1,
     "color": "white",
@@ -660,6 +663,7 @@
     "symbol": "=",
     "color": "dark_gray",
     "description": "Petrified coal created by intensely hot fire. It makes good fuel, but you would be better off using it for something else.",
+    "looks_like": "charcoal",
     "material": [
       "charcoal"
     ],
@@ -713,6 +717,7 @@
       "str": "thorn skin"
     },
     "description": "The tough, thorn-covered skin of a thorn skitter.",
+    "looks_like": "leather_sheet",
     "price_postapoc": "1 USD",
     "material": [
       "leather"
@@ -751,6 +756,7 @@
       "str": "strong bone"
     },
     "description": "A large, heavy monster bone.",
+    "looks_like": "bone",
     "weight": "385 g",
     "volume": "330 ml",
     "longest_side": "54 cm",
@@ -784,6 +790,7 @@
       "str": "crystallized fur sheet"
     },
     "description": "A large piece of crystallized fur; the surface is rough, resembling sandpaper. You must be careful not to injure yourself on the sharp edges.",
+    "looks_like": "leather_sheet",
     "price_postapoc": "25 USD",
     "material": [
       "crystallized_fur"
@@ -801,6 +808,7 @@
       "str": "crystal antler"
     },
     "description": "The stately antlers of a crystal walker; the long tines taper to a point and sparkle in the light.",
+    "looks_like": "antler",
     "price_postapoc": "150 USD",
     "material": [
       "crystal"

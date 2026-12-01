@@ -124,6 +124,18 @@
   "text": [
     { "name": "green postit", "id": "lab_postit_raptor_5", "text": "stable behavioral change" }
   ]
+},
+{
+  "type": "snippet",
+  "category": "lab_postit_raptor",
+  "text": [
+    { "name": "green postit", "id": "lab_postit_raptor_6", "text": "Raptors exhibit initial learning behavior" }
+  ]
 }
+  
+  
+  
+  
+  
   
 ]

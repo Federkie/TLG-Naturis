@@ -37,7 +37,7 @@
       "r": { "item": "raptor_evolution_tools", "chance": 30 }
     },
     "place_monster": [
-      { "group": "GROUP_RAPTOR_UPGRADES", "x": [2, 3], "y": [2, 6], "chance": 60 },
+      { "group": "GROUP_RAPTOR_UPGRADES", "x": [2, 3], "y": [2, 3], "chance": 60 },
       { "group": "GROUP_LAB", "x": [5, 18], "y": [5, 18], "repeat": 3 }
     ],
     "palettes": ["raptor_lab_palette"],

@@ -3,7 +3,7 @@
     "id": "f_rifle",
     "copy-from": "rifle_semi",
     "type": "ITEM",
-    "subtypes": [ "GUN" ],
+    "subtypes": ["GUN"],
     "name": { "str": "forest rifle" },
     "description": "The first prototype of the forest rifle consists of a steel housing enclosing several cylinders. It owes its rather unimaginative name to its inventor's lack of creativity.",
     "weight": "2400 g",
@@ -12,19 +12,19 @@
     "barrel_length": "451 mm",
     "price_postapoc": "35 USD",
     "to_hit": -1,
-    "material": [ "steel", "glass" ],
+    "material": ["steel", "glass"],
     "symbol": "(",
     "color": "brown",
-    "ammo": [ "fa_r"],
+    "ammo": ["fa_r"],
     "dispersion": 200,
     "durability": 8,
     "min_cycle_recoil": 900,
     "valid_mod_locations": [
-      [ "rail mount", 1 ],
-      [ "sights mount", 1 ],
-      [ "sling", 1 ]
+      ["rail mount", 1],
+      ["sights mount", 1],
+      ["sling", 1]
     ],
-    "pocket_data": [ { "pocket_type": "MAGAZINE_WELL", "item_restriction": [ "fa_mag" ] } ],
+    "pocket_data": [{ "pocket_type": "MAGAZINE_WELL", "item_restriction": ["fa_mag"] }],
     "melee_damage": { "bash": 9 }
   },
   {
@@ -54,10 +54,10 @@
     ],
     "flags": ["NEVER_JAMS"],
     "pocket_data": [{ "pocket_type": "MAGAZINE_WELL", "item_restriction": ["fa_mag"] }],
-    "use_action": [ "GUN_REPAIR" ],
+    "use_action": ["GUN_REPAIR"],
     "melee_damage": { "bash": 12 }
   },
- {
+  {
     "id": "root_circuit_rifle",
     "looks_like": "f_rifle",
     "type": "ITEM",
@@ -80,7 +80,9 @@
     "dispersion": 10,
     "recoil": 5,
     "durability": 4,
-    "modes": [["DEFAULT", "semi-auto", 1]],
+    "modes": [
+      ["DEFAULT", "semi-auto", 1]
+    ],
     "loudness": 2,
     "reload": 0,
     "clip_size": 6,
@@ -102,11 +104,10 @@
       "NO_REPAIR"
     ],
     "pocket_data": [
-      {
-        "pocket_type": "MAGAZINE",
-        "ammo_restriction": { "root_ammo": 6 }
-      }
-    ],
+    {
+      "pocket_type": "MAGAZINE",
+      "ammo_restriction": { "root_ammo": 6 }
+    }],
     "charge_info": {
       "recharge_type": "periodic",
       "time": "5 m",
@@ -117,5 +118,5 @@
   
   
   
-
+  
 ]

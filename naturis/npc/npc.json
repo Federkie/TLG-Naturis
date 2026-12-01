@@ -29,7 +29,6 @@
   "personality": {
     "aggression": 1,
     "bravery": 4,
-    "collector": 2,
     "altruism": 1
   }
 },
@@ -72,4 +71,7 @@
     "topic": "TALK_NATURIS_MONSTER_HUNTER"
   }],
   "replace_built_in_responses": true
-}]
+}
+
+
+]

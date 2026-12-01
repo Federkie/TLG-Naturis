@@ -80,14 +80,14 @@
     }]
   },
   {
-  "type": "effect_on_condition",
-  "id": "EOC_PET_EXTRA_UNLOCK_2_SPELL",
-  "effect": [
-  {
-    "u_add_effect": "extra_spell_2",
-    "duration": "PERMANENT"
-  }]
-},
+    "type": "effect_on_condition",
+    "id": "EOC_PET_EXTRA_UNLOCK_2_SPELL",
+    "effect": [
+    {
+      "u_add_effect": "extra_spell_2",
+      "duration": "PERMANENT"
+    }]
+  },
   {
     "type": "effect_on_condition",
     "id": "EOC_PET_MARTIAL_ART",
@@ -114,7 +114,17 @@
       "u_add_effect": "tamed_locker",
       "duration": "PERMANENT"
     }]
+  },
+  {
+  "type": "effect_on_condition",
+  "id": "EOC_RAPTOR_IDLE_SOUND",
+  "effect": {
+    "u_make_sound": "<raptor_sounds>",
+    "snippet": true,
+    "volume": 2,
+    "type": "speech"
   }
+}
   
   
   

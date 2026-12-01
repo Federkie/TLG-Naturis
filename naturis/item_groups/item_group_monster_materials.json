@@ -37,9 +37,15 @@
       ["raptor_tendon", 3],
       ["shard_crystal", 2],
       ["creature_remnant", 3],
+      ["living_wood", 4],
       ["crystal_seed", 2],
+      ["leaves_pink", 6],
       ["crystal_lattice", 2],
       ["forest_enzyme", 3],
+      ["static_chunk", 3],
+      ["static_residue", 4],
+      ["shadow_pearl", 1],
+      ["dragon_hair", 3],
       ["claw_long", 2]
     
       

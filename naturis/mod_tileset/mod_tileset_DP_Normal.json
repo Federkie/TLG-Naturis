@@ -299,7 +299,21 @@
           { "id": "end_piece", "fg": 173 },
           { "id": "unconnected", "fg": 168 }
         ]
-      }
+      },
+      { "id": "mon_fox_test", "fg": 174, "rotates": false, "bg": 5 },
+      {
+        "id": [
+          "overlay_worn_leather_armor_fox_mon_fox_test"
+        ],
+        "fg": 175
+      },
+      {
+        "id": [
+          "overlay_worn_storage_mon_fox_test"
+        ],
+        "fg": 176
+      },
+      { "id": "f_creature_cage", "fg": 177, "rotates": false }
     ]
   }]
 }]

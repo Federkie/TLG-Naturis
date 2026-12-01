@@ -83,7 +83,7 @@
   },
   {
     "type": "proficiency",
-    "id": "prof_raptor_care_enhaned",
+    "id": "prof_raptor_care_enhanced",
     "category": "prof_raptor",
     "name": { "str": "Raptor Friendship" },
     "description": "You have built a strong bond with your raptor.",
@@ -93,7 +93,24 @@
     "required_proficiencies": [
       "prof_raptor_care"
     ]
-  }
+  },
+  {
+  "type": "proficiency",
+  "id": "prof_sample_preparation",
+  "category": "prof_research",
+  "name": { "str": "Sample Preparation" },
+  "description": "You have experience in preparing and dissecting fresh samples.",
+  "can_learn": true,
+  "default_time_multiplier": 0.5,
+  "default_skill_penalty": 0.20,
+  "time_to_learn": "3 h"
+},
+{
+  "type": "proficiency_category",
+  "id": "prof_research",
+  "name": "Research Knowledge",
+  "description": "Knowledge and experience in research."
+}
   
   
   

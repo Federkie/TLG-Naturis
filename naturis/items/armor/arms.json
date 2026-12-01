@@ -90,7 +90,6 @@
     "melee_damage": { "bash": 1 },
     "passive_effects": [{ "id": "enchant_enhanced_stamina" }]
   },
-  
     {
     "type": "ITEM",
     "subtypes": [ "ARMOR", "TOOL", "ARTIFACT" ],

@@ -1,6 +1,6 @@
 [
   {
-    "id": "practice_research_basics",
+    "id": "practice_research",
     "type": "practice",
     "activity_level": "NO_EXERCISE",
     "category": "CC_PRACTICE",
@@ -14,8 +14,75 @@
     ],
     "practice_data": { "min_difficulty": 0, "max_difficulty": 1, "skill_limit": 2 },
     "tools": [
+      ["binoculars"]
+    ]
+  },
+  {
+    "id": "practice_research_basics",
+    "type": "practice",
+    "activity_level": "NO_EXERCISE",
+    "category": "CC_PRACTICE",
+    "subcategory": "CSC_PRACTICE_RESEARCH",
+    "name": "simple creature research",
+    "description": "You observe the newly emerged fauna, their habits and ways of life.",
+    "skill_used": "research",
+    "time": "4 h",
+    "autolearn": [
+      ["research", 2]
+    ],
+    "practice_data": { "min_difficulty": 2, "max_difficulty": 2, "skill_limit": 3 },
+    "tools": [
+      ["microscope"]
+    ],
+    "components": [
       [
-        "binoculars"
+        ["naturis_sample_prepared_small", 1]
+      ]
+    ]
+  },
+  {
+    "id": "practice_research_enhanced",
+    "type": "practice",
+    "activity_level": "NO_EXERCISE",
+    "category": "CC_PRACTICE",
+    "subcategory": "CSC_PRACTICE_RESEARCH",
+    "name": "creature research",
+    "description": "You observe the newly emerged fauna, their habits and ways of life.",
+    "skill_used": "research",
+    "time": "8 h",
+    "autolearn": [
+      ["research", 4]
+    ],
+    "practice_data": { "min_difficulty": 4, "max_difficulty": 4, "skill_limit": 5 },
+    "tools": [
+      ["microscope_dissecting"]
+    ],
+    "components": [
+      [
+        ["naturis_sample_prepared", 1]
+      ]
+    ]
+  },
+  {
+    "id": "practice_research_expanded",
+    "type": "practice",
+    "activity_level": "NO_EXERCISE",
+    "category": "CC_PRACTICE",
+    "subcategory": "CSC_PRACTICE_RESEARCH",
+    "name": "expanded creature research",
+    "description": "You observe the newly emerged fauna, their habits and ways of life.",
+    "skill_used": "research",
+    "time": "12 h",
+    "autolearn": [
+      ["research", 6]
+    ],
+    "practice_data": { "min_difficulty": 6, "max_difficulty": 7, "skill_limit": 9 },
+    "tools": [
+      ["microscope_dissecting"]
+    ],
+    "components": [
+      [
+        ["naturis_sample_prepared_apex", 1]
       ]
     ]
   }

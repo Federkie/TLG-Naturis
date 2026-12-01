@@ -179,7 +179,7 @@
     "place_item": [
       { "item": "tazer", "x": 3, "y": 1, "chance": 30 }
     ],
-    "place_monsters": [{ "monster": "GROUP_LAB", "x": [2, 6], "y": [2, 6], "chance": 30, "repeat": 3 }]
+    "place_monster": [{ "group": "GROUP_LAB", "x": [2, 6], "y": [2, 6], "chance": 30, "repeat": 3 }]
   }
 },
 {
@@ -205,7 +205,7 @@
     "place_item": [
       { "item": "tazer", "x": 3, "y": 1, "chance": 30 }
     ],
-    "place_monsters": [{ "monster": "GROUP_LAB", "x": [2, 6], "y": [2, 6], "chance": 30, "repeat": 3 }]
+    "place_monster": [{ "group": "GROUP_LAB", "x": [2, 6], "y": [2, 6], "chance": 30, "repeat": 3 }]
   }
 }
   

@@ -19,6 +19,7 @@ Current features:
 - mycelium_mother (mycelium)
 - mycelium bandages
 - dormant seed extract
+- thermal extract
 - 4
 - crystal field trap
 - grounding anchor
@@ -65,13 +66,11 @@ Current features:
 - fa_s crystal
 - claw staff
 - freeze gauntlets
-- pet enhancer
 - 9
 - static leather armor
 - tech ring
 - 10
 - profi pet stimulator
-- pet enhancer plus
 
 
 ## New creatures:
@@ -124,6 +123,8 @@ Current features:
 - ancient raptor
 - Primus
 - shiny sphere
+- glow fox
+- exploding rabbit
 
 ## Raptor Mutations
 - ancient thorn raptor
@@ -191,7 +192,6 @@ Books:
 - the stylish hunter!
 - hunting monsters
 - hunted monsters collector's edition
-- pet martial arts (+ recipe)
 
 Traps: 
 - electric hunting trap (+recipe)

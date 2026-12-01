@@ -39,6 +39,7 @@
     "items": {
       "U": [{ "item": "NC_DOCTOR_coat", "chance": 70, "repeat": [1, 3] },
         { "item": "NC_DOCTOR_misc", "chance": 70, "repeat": [1, 3] },
+        { "item": "SUS_welding_gear", "chance": 30, "repeat": [1, 2] },
         { "item": "raptor_hatching_tools", "chance": 50, "repeat": [1, 3] },
         { "item": "tools_science", "chance": 50, "repeat": [1, 3] },
         { "item": "science", "chance": 50, "repeat": [1, 3] },
