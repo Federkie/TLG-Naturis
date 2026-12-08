@@ -441,7 +441,7 @@
     "id": "mon_fox_test",
     "type": "MONSTER",
     "name": { "str": "fox", "str_pl": "foxes" },
-    "description": "A small, omnivorous canine with almost cat-like mannerisms.  It is a solitary hunter, and one of the only canids able to climb trees.",
+    "description": "A fox with a greenish shimmer. It appears tamer than others of its kind and observes its surroundings very attentively.",
     "looks_like": "mon_fox",
     "luminance": 5,
     "default_faction": "fox",

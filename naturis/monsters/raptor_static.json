@@ -2,7 +2,7 @@
   {
     "id": "mon_static_thunder_raptor",
     "type": "MONSTER",
-    "name": { "str": "thunder raptor", "str_pl": "zero raptors" },
+    "name": { "str": "thunder raptor", "str_pl": "thunder raptors" },
     "description": "A large, upright walking lizard with powerful hind legs. Its eyes appear alert, but not aggressive. Once tamed, it would surely make a loyal companion.",
     "default_faction": "forest",
     "bodytype": "kangoroo",
@@ -17,7 +17,7 @@
     "symbol": "R",
     "color": "brown",
     "morale": 80,
-    "aggression": 40,
+    "aggression": 20,
     "aggro_character": false,
     "melee_skill": 6,
     "melee_dice": 3,
@@ -27,9 +27,9 @@
     "melee_damage": [{ "damage_type": "cut", "amount": 4 }],
     "dodge": 3,
     "stomach_size": 9000,
-    "regenerates": 10,
+    "regenerates": 0,
     "regeneration_modifiers": [
-      ["critter_well_fed", 5]
+      ["critter_well_fed", 3]
     ],
     "path_settings": { "max_dist": 20, "avoid_dangerous_fields": true, "avoid_sharp": true },
     "anger_triggers": ["FRIEND_ATTACKED", "HURT"],
@@ -47,7 +47,7 @@
         "id": "raptor_idle_sound",
         "type": "spell",
         "spell_data": { "id": "raptor_idle_sound" },
-        "cooldown": 600,
+        "cooldown": 1200,
         "allow_no_target": true,
         "monster_message": "",
         "condition": {
@@ -101,7 +101,7 @@
       "BELLYUP",
       "GOODHEARING"
     ],
-    "armor": { "bash": 10, "cut": 14, "bullet": 6, "electric": 2 }
+    "armor": { "bash": 4, "cut": 6, "bullet": 4, "electric": 20 }
   },
   {
     "id": "mon_static_tempest_raptor",
@@ -121,7 +121,7 @@
     "symbol": "R",
     "color": "brown",
     "morale": 80,
-    "aggression": 40,
+    "aggression": 20,
     "aggro_character": false,
     "melee_skill": 6,
     "melee_dice": 3,
@@ -131,9 +131,9 @@
     "melee_damage": [{ "damage_type": "cut", "amount": 4 }],
     "dodge": 3,
     "stomach_size": 9000,
-    "regenerates": 10,
+    "regenerates": 0,
     "regeneration_modifiers": [
-      ["critter_well_fed", 5]
+      ["critter_well_fed", 3]
     ],
     "path_settings": { "max_dist": 20, "avoid_dangerous_fields": true, "avoid_sharp": true },
     "anger_triggers": ["FRIEND_ATTACKED", "HURT"],
@@ -151,7 +151,7 @@
         "id": "raptor_idle_sound",
         "type": "spell",
         "spell_data": { "id": "raptor_idle_sound" },
-        "cooldown": 600,
+        "cooldown": 1200,
         "allow_no_target": true,
         "monster_message": "",
         "condition": {
@@ -205,7 +205,7 @@
       "BELLYUP",
       "GOODHEARING"
     ],
-    "armor": { "bash": 10, "cut": 14, "bullet": 6, "electric": 2 }
+    "armor": { "bash": 5, "cut": 7, "bullet": 3, "electric": 20 }
   },
   {
     "id": "mon_static_singularity_raptor",
@@ -225,7 +225,7 @@
     "symbol": "R",
     "color": "brown",
     "morale": 80,
-    "aggression": 40,
+    "aggression": 20,
     "aggro_character": false,
     "melee_skill": 6,
     "melee_dice": 3,
@@ -235,9 +235,9 @@
     "melee_damage": [{ "damage_type": "cut", "amount": 4 }],
     "dodge": 3,
     "stomach_size": 9000,
-    "regenerates": 10,
+    "regenerates": 0,
     "regeneration_modifiers": [
-      ["critter_well_fed", 5]
+      ["critter_well_fed", 3]
     ],
     "path_settings": { "max_dist": 20, "avoid_dangerous_fields": true, "avoid_sharp": true },
     "anger_triggers": ["FRIEND_ATTACKED", "HURT"],
@@ -255,7 +255,7 @@
         "id": "raptor_idle_sound",
         "type": "spell",
         "spell_data": { "id": "raptor_idle_sound" },
-        "cooldown": 600,
+        "cooldown": 1200,
         "allow_no_target": true,
         "monster_message": "",
         "condition": {
@@ -309,7 +309,7 @@
       "BELLYUP",
       "GOODHEARING"
     ],
-    "armor": { "bash": 10, "cut": 14, "bullet": 6, "electric": 2 }
+    "armor": { "bash": 5, "cut": 8, "bullet": 4, "electric": 25 }
   }
   
   

@@ -18,7 +18,7 @@
     "symbol": "R",
     "color": "brown",
     "morale": 80,
-    "aggression": 40,
+    "aggression": 20,
     "aggro_character": false,
     "melee_skill": 6,
     "melee_dice": 3,
@@ -28,9 +28,9 @@
     "melee_damage": [{ "damage_type": "cut", "amount": 4 }],
     "dodge": 3,
     "stomach_size": 9000,
-    "regenerates": 10,
+    "regenerates": 0,
     "regeneration_modifiers": [
-      ["critter_well_fed", 5]
+      ["critter_well_fed", 3]
     ],
     "path_settings": { "max_dist": 20, "avoid_dangerous_fields": true, "avoid_sharp": true },
     "anger_triggers": ["FRIEND_ATTACKED", "HURT"],
@@ -48,7 +48,7 @@
         "id": "raptor_idle_sound",
         "type": "spell",
         "spell_data": { "id": "raptor_idle_sound" },
-        "cooldown": 600,
+        "cooldown": 1200,
         "allow_no_target": true,
         "monster_message": "",
         "condition": {
@@ -115,7 +115,7 @@
       "BELLYUP",
       "GOODHEARING"
     ],
-    "armor": { "bash": 12, "cut": 15, "bullet": 7, "electric": 2 }
+    "armor": { "bash": 4, "cut": 4, "bullet": 7, "electric": 2 }
   },
   {
     "id": "mon_ice_frostspike_raptor",
@@ -146,9 +146,9 @@
     "melee_damage": [{ "damage_type": "cut", "amount": 4 }],
     "dodge": 5,
     "stomach_size": 9000,
-    "regenerates": 10,
+    "regenerates": 0,
     "regeneration_modifiers": [
-      ["critter_well_fed", 5]
+      ["critter_well_fed", 3]
     ],
     "path_settings": { "max_dist": 20, "avoid_dangerous_fields": true, "avoid_sharp": true },
     "anger_triggers": ["FRIEND_ATTACKED", "HURT"],
@@ -166,7 +166,7 @@
         "id": "raptor_idle_sound",
         "type": "spell",
         "spell_data": { "id": "raptor_idle_sound" },
-        "cooldown": 600,
+        "cooldown": 1200,
         "allow_no_target": true,
         "monster_message": "",
         "condition": {
@@ -233,7 +233,7 @@
       "BELLYUP",
       "GOODHEARING"
     ],
-    "armor": { "bash": 8, "cut": 12, "bullet": 6, "electric": 2 }
+    "armor": { "bash": 3, "cut": 4, "bullet": 5, "electric": 2 }
   },
   {
     "id": "mon_ice_blizzard_raptor",
@@ -255,7 +255,7 @@
     "color": "brown",
     "morale": 200,
     "aggro_character": false,
-    "aggression": 60,
+    "aggression": 30,
     "melee_skill": 6,
     "melee_dice": 3,
     "melee_dice_sides": 6,
@@ -264,9 +264,9 @@
     "melee_damage": [{ "damage_type": "cut", "amount": 5 }],
     "dodge": 1,
     "stomach_size": 9000,
-    "regenerates": 10,
+    "regenerates": 0,
     "regeneration_modifiers": [
-      ["critter_well_fed", 5]
+      ["critter_well_fed", 3]
     ],
     "path_settings": { "max_dist": 20, "avoid_dangerous_fields": true, "avoid_sharp": true },
     "anger_triggers": ["FRIEND_ATTACKED", "HURT"],
@@ -283,7 +283,7 @@
         "id": "raptor_idle_sound",
         "type": "spell",
         "spell_data": { "id": "raptor_idle_sound" },
-        "cooldown": 600,
+        "cooldown": 1200,
         "allow_no_target": true,
         "monster_message": "",
         "condition": {
@@ -344,7 +344,7 @@
       "BELLYUP",
       "GOODHEARING"
     ],
-    "armor": { "bash": 10, "cut": 14, "bullet": 6, "electric": 2 }
+    "armor": { "bash": 10, "cut": 10, "bullet": 2, "electric": 2 }
   }
   
   

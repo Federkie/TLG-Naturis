@@ -84,7 +84,7 @@
     "proficiencies": [{ "proficiency": "prof_handloading" }],
     "components": [
       [
-        ["shard_fire", 1]
+        ["heated_powder", 2]
       ],
       [
         ["copper", 1]
