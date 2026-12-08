@@ -455,10 +455,10 @@
   "id": "forest_dog",
   "type": "harvest",
   "entries": [
+    { "drop": "forest_enzyme", "type": "bone", "base_num": [0, 5], "max": 10 },
     { "drop": "bone", "type": "bone", "mass_ratio": 0.2 },
     { "drop": "skull_canis", "type": "bone", "scale_num": [0, 1], "max": 1 },
-    { "drop": "forest_enzyme", "type": "bone", "mass_ratio": 0.001 },
-    { "drop": "vine_30", "type": "skin", "mass_ratio": 0.5 },
+    { "drop": "vine_30", "type": "skin", "mass_ratio": 0.0001 },
     { "drop": "withered", "type": "skin", "mass_ratio": 0.2 }
   ]
 },
@@ -466,9 +466,9 @@
   "id": "walking_tree",
   "type": "harvest",
   "entries": [
-    { "drop": "living_wood", "type": "bone", "mass_ratio": 0.2 },
-    { "drop": "bone", "type": "bone", "mass_ratio": 0.01 },
-    { "drop": "vine_30", "type": "skin", "mass_ratio": 0.02 },
+    { "drop": "living_wood", "type": "bone", "mass_ratio": 0.02 },
+    { "drop": "bone", "type": "bone", "mass_ratio": 0.1 },
+    { "drop": "vine_30", "type": "skin", "mass_ratio": 0.0002 },
     { "drop": "withered", "type": "skin", "mass_ratio": 0.01 }
   ]
 },
