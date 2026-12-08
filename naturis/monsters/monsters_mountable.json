@@ -17,7 +17,7 @@
     "symbol": "R",
     "color": "brown",
     "morale": 100,
-    "aggression": 30,
+    "aggression": 10,
     "aggro_character": false,
     "melee_skill": 4,
     "melee_dice": 2,
@@ -27,9 +27,9 @@
     "melee_damage": [{ "damage_type": "cut", "amount": 4 }],
     "dodge": 4,
     "stomach_size": 8500,
-    "regenerates": 8,
+    "regenerates": 0,
     "regeneration_modifiers": [
-      ["critter_well_fed", 4]
+      ["critter_well_fed", 2]
     ],
     "path_settings": { "max_dist": 20, "avoid_dangerous_fields": true, "avoid_sharp": true },
     "anger_triggers": ["FRIEND_ATTACKED", "HURT"],
@@ -51,7 +51,7 @@
         "id": "raptor_idle_sound",
         "type": "spell",
         "spell_data": { "id": "raptor_idle_sound" },
-        "cooldown": 600,
+        "cooldown": 1200,
         "allow_no_target": true,
         "monster_message": "",
         "condition": {
@@ -116,7 +116,7 @@
       "BELLYUP",
       "GOODHEARING"
     ],
-    "armor": { "bash": 3, "cut": 6, "bullet": 2, "electric": 2 }
+    "armor": { "bash": 1, "cut": 2, "electric": 1 }
   },
   {
     "id": "mon_static_raptor",
@@ -136,7 +136,7 @@
     "symbol": "R",
     "color": "brown",
     "morale": 80,
-    "aggression": 30,
+    "aggression": 10,
     "aggro_character": false,
     "melee_skill": 6,
     "melee_dice": 2,
@@ -146,9 +146,9 @@
     "melee_damage": [{ "damage_type": "cut", "amount": 5 }],
     "dodge": 4,
     "stomach_size": 9000,
-    "regenerates": 8,
+    "regenerates": 0,
     "regeneration_modifiers": [
-      ["critter_well_fed", 4]
+      ["critter_well_fed", 2]
     ],
     "path_settings": { "max_dist": 20, "avoid_dangerous_fields": true, "avoid_sharp": true },
     "anger_triggers": ["FRIEND_ATTACKED", "HURT"],
@@ -167,7 +167,7 @@
         "id": "raptor_idle_sound",
         "type": "spell",
         "spell_data": { "id": "raptor_idle_sound" },
-        "cooldown": 600,
+        "cooldown": 1200,
         "allow_no_target": true,
         "monster_message": "",
         "condition": {
@@ -234,7 +234,7 @@
       "BELLYUP",
       "GOODHEARING"
     ],
-    "armor": { "bash": 4, "cut": 7, "bullet": 4, "electric": 12 }
+    "armor": { "bash": 2, "cut": 2, "bullet": 1, "electric": 4 }
   },
   {
     "id": "mon_crystal_raptor",
@@ -254,7 +254,7 @@
     "symbol": "R",
     "color": "brown",
     "morale": 100,
-    "aggression": 40,
+    "aggression": 20,
     "aggro_character": false,
     "melee_skill": 5,
     "melee_dice": 2,
@@ -264,9 +264,9 @@
     "melee_damage": [{ "damage_type": "cut", "amount": 4 }],
     "dodge": 2,
     "stomach_size": 9000,
-    "regenerates": 8,
+    "regenerates": 0,
     "regeneration_modifiers": [
-      ["critter_well_fed", 4]
+      ["critter_well_fed", 2]
     ],
     "path_settings": { "max_dist": 20, "avoid_dangerous_fields": true, "avoid_sharp": true },
     "anger_triggers": ["FRIEND_ATTACKED", "HURT"],
@@ -284,7 +284,7 @@
         "id": "raptor_idle_sound",
         "type": "spell",
         "spell_data": { "id": "raptor_idle_sound" },
-        "cooldown": 600,
+        "cooldown": 1200,
         "allow_no_target": true,
         "monster_message": "",
         "condition": {
@@ -350,7 +350,7 @@
       "BELLYUP",
       "GOODHEARING"
     ],
-    "armor": { "bash": 5, "cut": 10, "bullet": 4, "electric": 2 }
+    "armor": { "bash": 2, "cut": 4, "bullet": 1, "electric": 2 }
   },
   {
     "id": "mon_ancient_raptor",
@@ -370,7 +370,7 @@
     "symbol": "R",
     "color": "brown",
     "morale": 90,
-    "aggression": 30,
+    "aggression": 10,
     "aggro_character": false,
     "melee_skill": 6,
     "melee_dice": 3,
@@ -380,9 +380,9 @@
     "melee_damage": [{ "damage_type": "cut", "amount": 5 }],
     "dodge": 3,
     "stomach_size": 9000,
-    "regenerates": 8,
+    "regenerates": 0,
     "regeneration_modifiers": [
-      ["critter_well_fed", 4]
+      ["critter_well_fed", 2]
     ],
     "path_settings": { "max_dist": 20, "avoid_dangerous_fields": true, "avoid_sharp": true },
     "anger_triggers": ["FRIEND_ATTACKED", "HURT"],
@@ -400,7 +400,7 @@
         "id": "raptor_idle_sound",
         "type": "spell",
         "spell_data": { "id": "raptor_idle_sound" },
-        "cooldown": 600,
+        "cooldown": 1200,
         "allow_no_target": true,
         "monster_message": "",
         "condition": {
@@ -475,7 +475,7 @@
       "BELLYUP",
       "GOODHEARING"
     ],
-    "armor": { "bash": 8, "cut": 11, "bullet": 6, "electric": 2 }
+    "armor": { "bash": 2, "cut": 2, "bullet": 2, "electric": 1 }
   },
   {
     "id": "mon_ice_raptor",
@@ -495,7 +495,7 @@
     "symbol": "R",
     "color": "brown",
     "morale": 120,
-    "aggression": 30,
+    "aggression": 10,
     "aggro_character": false,
     "melee_skill": 6,
     "melee_dice": 3,
@@ -505,9 +505,9 @@
     "melee_damage": [{ "damage_type": "cut", "amount": 4 }],
     "dodge": 3,
     "stomach_size": 9000,
-    "regenerates": 8,
+    "regenerates": 0,
     "regeneration_modifiers": [
-      ["critter_well_fed", 4]
+      ["critter_well_fed", 2]
     ],
     "path_settings": { "max_dist": 20, "avoid_dangerous_fields": true, "avoid_sharp": true },
     "anger_triggers": ["FRIEND_ATTACKED", "HURT"],
@@ -525,7 +525,7 @@
         "id": "raptor_idle_sound",
         "type": "spell",
         "spell_data": { "id": "raptor_idle_sound" },
-        "cooldown": 600,
+        "cooldown": 1200,
         "allow_no_target": true,
         "monster_message": "",
         "condition": {
@@ -600,7 +600,7 @@
       "COLDPROOF",
       "GOODHEARING"
     ],
-    "armor": { "bash": 10, "cut": 12, "bullet": 6, "electric": 2 }
+    "armor": { "bash": 2, "cut": 2, "bullet": 1, "electric": 2 }
   },
   {
     "id": "mon_fire_raptor",
@@ -620,7 +620,7 @@
     "symbol": "R",
     "color": "brown",
     "morale": 80,
-    "aggression": 30,
+    "aggression": 10,
     "aggro_character": false,
     "melee_skill": 6,
     "melee_dice": 3,
@@ -630,9 +630,9 @@
     "melee_damage": [{ "damage_type": "cut", "amount": 2 }],
     "dodge": 3,
     "stomach_size": 9000,
-    "regenerates": 8,
+    "regenerates": 0,
     "regeneration_modifiers": [
-      ["critter_well_fed", 4]
+      ["critter_well_fed", 2]
     ],
     "path_settings": { "max_dist": 20, "avoid_dangerous_fields": true, "avoid_sharp": true },
     "anger_triggers": ["FRIEND_ATTACKED", "HURT"],
@@ -650,7 +650,7 @@
         "id": "raptor_idle_sound",
         "type": "spell",
         "spell_data": { "id": "raptor_idle_sound" },
-        "cooldown": 600,
+        "cooldown": 1200,
         "allow_no_target": true,
         "monster_message": "",
         "condition": {
@@ -726,7 +726,7 @@
       "BELLYUP",
       "GOODHEARING"
     ],
-    "armor": { "bash": 6, "cut": 9, "bullet": 4, "electric": 1 }
+    "armor": { "bash": 2, "cut": 3, "bullet": 1, "electric": 1 }
   }
   
   

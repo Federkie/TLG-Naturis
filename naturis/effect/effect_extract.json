@@ -116,6 +116,7 @@
   "id": "effect_thermal_extract",
   "name": ["thermally stimulated"],
   "desc": ["Your body is better protected against cold temperatures."],
+  "apply_message": "You feel a pleasant warmth within you.",
   "rating": "good",
   "max_duration": "3 hours",
   "enchantments": [

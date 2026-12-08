@@ -30,6 +30,7 @@
     "longest_side": "30 cm",
     "to_hit": -1,
     "melee_damage": { "bash": 3 },
+    "flags": ["SINGLE_USE"],
     "use_action": {
       "type": "cast_spell",
       "spell_id": "summon_birds",
@@ -53,6 +54,7 @@
     "longest_side": "30 cm",
     "to_hit": -1,
     "melee_damage": { "bash": 3 },
+    "flags": ["SINGLE_USE"],
     "use_action": {
       "type": "cast_spell",
       "spell_id": "summon_animal_pets",

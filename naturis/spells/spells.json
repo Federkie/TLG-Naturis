@@ -1203,12 +1203,13 @@
   "name": { "str": "Raptor Call" },
   "description": "Produces a raptor sound.",
   "message": "",
-  "valid_targets": ["self", "ground", "ally"],
+  "valid_targets": ["self", "ground"],
   "effect": "effect_on_condition",
   "effect_str": "EOC_RAPTOR_IDLE_SOUND",
   "shape": "blast",
   "min_range": 0,
-  "max_range": 0
+  "max_range": 0,
+  "flags": ["NO_EXPLOSION_SFX"]
 }
   
 ]

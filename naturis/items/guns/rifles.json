@@ -87,12 +87,7 @@
     "reload": 0,
     "clip_size": 6,
     "valid_mod_locations": [
-      ["grip", 1],
-      ["rail", 1],
-      ["sights", 1],
-      ["sling", 1],
-      ["stock", 1],
-      ["stock accessory", 1]
+      ["sling", 1]
     ],
     "ammo": ["root_ammo"],
     "ammo_effects": ["TRIP"],

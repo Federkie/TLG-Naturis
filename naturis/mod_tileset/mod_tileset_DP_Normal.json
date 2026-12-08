@@ -313,7 +313,19 @@
         ],
         "fg": 176
       },
-      { "id": "f_creature_cage", "fg": 177, "rotates": false }
+      { "id": "f_creature_cage", "fg": 177, "rotates": false },
+      { "id": "forest_heart_0", "fg": 178, "rotates": false },
+      { "id": "fairy_ring", "fg": 179, "rotates": false },
+      { "id": "forgotten_cellar", "fg": 180, "rotates": false },
+      { "id": "burning_fields", "fg": 181, "rotates": false },
+      { "id": "hunter_camp", "fg": 182, "rotates": false },
+      { "id": "hunting_fields", "fg": 183, "rotates": false },
+      { "id": "pink_ravine", "fg": 184, "rotates": false },
+      { "id": "static_fields", "fg": 185, "rotates": false },
+      { "id": "crystal_grove", "fg": 186, "rotates": false },
+      { "id": "frostbound_cavern_entrance", "fg": 187, "rotates": false },
+      { "id": "monster_nest", "fg": 188, "rotates": false },
+      { "id": "awakening_grove", "fg": 189, "rotates": false }
     ]
   }]
 }]

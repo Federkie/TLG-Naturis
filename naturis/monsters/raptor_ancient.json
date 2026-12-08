@@ -18,7 +18,7 @@
     "symbol": "R",
     "color": "brown",
     "morale": 80,
-    "aggression": 40,
+    "aggression": 20,
     "aggro_character": false,
     "melee_skill": 7,
     "melee_dice": 3,
@@ -28,9 +28,9 @@
     "melee_damage": [{ "damage_type": "cut", "amount": 5 }],
     "dodge": 1,
     "stomach_size": 9000,
-    "regenerates": 10,
+    "regenerates": 0,
     "regeneration_modifiers": [
-      ["critter_well_fed", 5]
+      ["critter_well_fed", 3]
     ],
     "path_settings": { "max_dist": 20, "avoid_dangerous_fields": true, "avoid_sharp": true },
     "anger_triggers": ["FRIEND_ATTACKED", "HURT"],
@@ -48,7 +48,7 @@
         "id": "raptor_idle_sound",
         "type": "spell",
         "spell_data": { "id": "raptor_idle_sound" },
-        "cooldown": 600,
+        "cooldown": 1200,
         "allow_no_target": true,
         "monster_message": "",
         "condition": {
@@ -123,7 +123,7 @@
       "BELLYUP",
       "GOODHEARING"
     ],
-    "armor": { "bash": 10, "cut": 14, "bullet": 6, "electric": 2 }
+    "armor": { "bash": 6, "cut": 8, "bullet": 4, "electric": 2 }
   },
   {
     "id": "mon_ancient_stalker_raptor",
@@ -144,7 +144,7 @@
     "symbol": "R",
     "color": "brown",
     "morale": 100,
-    "aggression": 40,
+    "aggression": 20,
     "aggro_character": false,
     "melee_skill": 7,
     "melee_dice": 3,
@@ -154,9 +154,9 @@
     "melee_damage": [{ "damage_type": "cut", "amount": 2 }],
     "dodge": 5,
     "stomach_size": 9000,
-    "regenerates": 10,
+    "regenerates": 0,
     "regeneration_modifiers": [
-      ["critter_well_fed", 5]
+      ["critter_well_fed", 3]
     ],
     "path_settings": { "max_dist": 20, "avoid_dangerous_fields": true, "avoid_sharp": true },
     "anger_triggers": ["FRIEND_ATTACKED", "HURT"],
@@ -174,7 +174,7 @@
         "id": "raptor_idle_sound",
         "type": "spell",
         "spell_data": { "id": "raptor_idle_sound" },
-        "cooldown": 600,
+        "cooldown": 1200,
         "allow_no_target": true,
         "monster_message": "",
         "condition": {
@@ -254,7 +254,7 @@
       "BELLYUP",
       "GOODHEARING"
     ],
-    "armor": { "bash": 10, "cut": 14, "bullet": 6, "electric": 2 }
+    "armor": { "bash": 5, "cut": 6, "bullet": 1, "electric": 2 }
   },
   {
     "id": "mon_ancient_striker_raptor",
@@ -275,7 +275,7 @@
     "symbol": "R",
     "color": "brown",
     "morale": 150,
-    "aggression": 60,
+    "aggression": 30,
     "aggro_character": false,
     "melee_skill": 7,
     "melee_dice": 4,
@@ -285,9 +285,9 @@
     "melee_damage": [{ "damage_type": "cut", "amount": 4 }],
     "dodge": 3,
     "stomach_size": 9000,
-    "regenerates": 10,
+    "regenerates": 0,
     "regeneration_modifiers": [
-      ["critter_well_fed", 5]
+      ["critter_well_fed", 3]
     ],
     "path_settings": { "max_dist": 20, "avoid_dangerous_fields": true, "avoid_sharp": true },
     "anger_triggers": ["FRIEND_ATTACKED", "HURT"],
@@ -305,7 +305,7 @@
         "id": "raptor_idle_sound",
         "type": "spell",
         "spell_data": { "id": "raptor_idle_sound" },
-        "cooldown": 600,
+        "cooldown": 1200,
         "allow_no_target": true,
         "monster_message": "",
         "condition": {
@@ -378,7 +378,7 @@
       "BELLYUP",
       "GOODHEARING"
     ],
-    "armor": { "bash": 18, "cut": 18, "bullet": 4, "electric": 1 }
+    "armor": { "bash": 8, "cut": 10, "bullet": 4, "electric": 1 }
   }
   
   

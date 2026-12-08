@@ -450,11 +450,11 @@
     "material": [ "bone" ],
     "symbol": "/",
     "color": "light_gray",
-    "qualities": [ [ "CUT", 2 ], [ "BUTCHER", -23 ] ],
+    "qualities": [ [ "CUT", 1 ], [ "BUTCHER", -23 ] ],
     "techniques": [ "WBLOCK_0" ],
     "flags": [ "SHEATH_KNIFE" ],
     "weapon_category": [ "KNIVES" ],
-    "melee_damage": { "bash": 2, "cut": 14 },
+    "melee_damage": { "bash": 2, "stab": 14 },
     "thrown_damage": [ { "damage_type": "stab", "amount": 9 } ]
   },
   {
@@ -476,7 +476,7 @@
     "qualities": [ [ "CUT", 2 ], [ "CUT_FINE", 2 ], [ "BUTCHER", 25 ] ],
     "flags": [ "SHEATH_KNIFE", "NONCONDUCTIVE" ],
     "weapon_category": [ "KNIVES" ],
-    "thrown_damage": [ { "damage_type": "cut", "amount": 8 } ],
+    "thrown_damage": [ { "damage_type": "stab", "amount": 8 } ],
     "melee_damage": { "stab": 10 }
   },
     {
@@ -573,10 +573,10 @@
     "material": [ "perennial_ice", "leather_durable" ],
     "symbol": "/",
     "color": "dark_gray",
-    "qualities": [ [ "CUT", 2 ], [ "CUT_FINE", 1 ], [ "BUTCHER", 15 ] ],
+    "qualities": [ [ "CUT", 1 ], [ "CUT_FINE", 1 ], [ "BUTCHER", 15 ] ],
     "flags": [ "SHEATH_KNIFE", "MUNDANE", "NONCONDUCTIVE" ],
     "weapon_category": [ "KNIVES" ],
-    "thrown_damage": [ { "damage_type": "cut", "amount": 8 } ],
+    "thrown_damage": [ { "damage_type": "stab", "amount": 8 } ],
     "melee_damage": { "stab": 9 },
     "passive_effects": [{ "id": "slow_enchant" }]
   },
@@ -598,5 +598,27 @@
     "to_hit": { "grip": "weapon", "length": "short", "surface": "any", "balance": "neutral" },
     "price": "1 USD",
     "melee_damage": { "bash": 16 }
+  },
+  {
+    "id": "claw_knife_grip",
+    "type": "ITEM",
+    "subtypes": [ "TOOL" ],
+    "category": "weapons",
+    "name": { "str": "improved claw knife" },
+    "description": "A simple knife, fashioned from the claw of a raptor. An improved grip ensures more precise attacks.",
+    "volume": "325 ml",
+    "weight": "330 g",
+    "longest_side": "39 cm",
+    "price_postapoc": "2 USD",
+    "to_hit": { "grip": "weapon", "length": "hand", "surface": "point", "balance": "neutral" },
+    "material": [ "bone", "wood" ],
+    "symbol": "/",
+    "color": "light_gray",
+    "qualities": [ [ "CUT", 1 ], [ "BUTCHER", -23 ] ],
+    "techniques": [ "WBLOCK_0" ],
+    "flags": [ "SHEATH_KNIFE" ],
+    "weapon_category": [ "KNIVES" ],
+    "melee_damage": { "bash": 2, "stab": 14 },
+    "thrown_damage": [ { "damage_type": "stab", "amount": 9 } ]
   }
 ]
