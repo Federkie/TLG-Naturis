@@ -1,0 +1,38 @@
+[
+  {
+    "type": "mapgen",
+    "nested_mapgen_id": "forest_biome_hollow_1x1",
+    "object": {
+      "mapgensize": [1, 1],
+      "rows": [
+        "v"
+      ],
+      "palettes": ["awakening_palette"],
+      "terrain": {
+        "v": "t_tree_hollowed"
+      }
+    }
+  },
+  {
+    "type": "mapgen",
+    "nested_mapgen_id": "forest_biome_tree_1x1",
+    "object": {
+      "mapgensize": [1, 1],
+      "rows": [
+        "t"
+      ],
+      "palettes": ["awakening_palette"]
+    }
+  },
+  {
+  "type": "mapgen",
+  "nested_mapgen_id": "forest_biome_bees_1x1",
+  "object": {
+    "mapgensize": [1, 1],
+    "rows": [
+      ","
+    ],
+    "palettes": ["awakening_palette"]
+  }
+}
+]

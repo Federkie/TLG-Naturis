@@ -1,0 +1,35 @@
+[
+  {
+    "type": "mapgen",
+    "nested_mapgen_id": "ice_river_flower_1x1",
+    "object": {
+      "mapgensize": [1, 1],
+      "rows": [
+        "f"
+      ],
+      "palettes": ["frozen_palette"]
+    }
+  },
+  {
+    "type": "mapgen",
+    "nested_mapgen_id": "ice_river_pillar_1x1",
+    "object": {
+      "mapgensize": [1, 1],
+      "rows": [
+        "I"
+      ],
+      "palettes": ["frozen_palette"]
+    }
+  },
+  {
+    "type": "mapgen",
+    "nested_mapgen_id": "ice_river_tree_1x1",
+    "object": {
+      "mapgensize": [1, 1],
+      "rows": [
+        "i"
+      ],
+      "palettes": ["frozen_palette"]
+    }
+  }
+]

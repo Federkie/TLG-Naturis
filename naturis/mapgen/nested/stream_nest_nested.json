@@ -18,6 +18,24 @@
         { "group": "GROUP_OTTER_BIG", "x": [2], "y": [2] }
       ]
     }
+  },
+    {
+    "type": "mapgen",
+    "nested_mapgen_id": "stream_4x4_lr_01",
+    "object": {
+      "mapgensize": [4, 4],
+      "rows": [
+        " ~. ",
+        "~.. ",
+        "~.. ",
+        " ~  "
+      ],
+      "flags": ["ERASE_ALL_BEFORE_PLACING_TERRAIN"],
+      "terrain": { ".": "t_ice_perma", "~": "t_water_moving_sh" },
+            "place_monster": [
+        { "group": "GROUP_FROST_GROUND", "x": [2], "y": [2] }
+      ]
+    }
   }
   
   

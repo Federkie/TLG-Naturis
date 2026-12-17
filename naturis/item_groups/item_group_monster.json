@@ -3,7 +3,7 @@
     "id": "monster_weapons",
     "type": "item_group",
     "items": [
-      { "item": "f_rifle", "prob": 4, "charges": [0, 20] },
+      { "item": "f_rifle", "prob": 3, "charges": [0, 20] },
       { "item": "disk_cutting", "prob": 5, "count": [1, 10] },
       { "item": "fa_r_heat", "prob": 3, "count": [1, 10] },
       { "item": "fa_r_leaves", "prob": 3, "count": [1, 10] },
@@ -14,23 +14,15 @@
       { "item": "fa_mag", "prob": 4 },
       ["arrow_wood_crystal", 4],
       ["sword_rooted", 1],
-      ["permafrost_cleaver", 1],
-      ["regenerating_staff", 3],
+      ["permafrost_cleaver", 2],
+      ["regenerating_staff", 5],
       ["staff_claw", 1],
       ["sword_static", 1],
       ["rapid_epee", 1],
       ["crystal_ax", 2],
-      ["claw_knife", 3],
-      ["knife_forest", 1]
+      ["claw_knife", 4],
+      ["claw_knife_grip", 3],
+      ["knife_forest", 2]
     ]
   }
-  
-  
-  
-  
-  
-  
-  
-  
-  
 ]

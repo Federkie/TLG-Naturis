@@ -1,0 +1,119 @@
+[
+{
+  "type": "mapgen",
+  "nested_mapgen_id": "forest_biome_flower_8x8",
+  "object": {
+    "mapgensize": [8, 8],
+    "rows": [
+      "........",
+      "...222..",
+      "..2222..",
+      "...2222.",
+      "........",
+      "..22.2..",
+      "...222..",
+      "...2...."
+    ],
+    "palettes": ["awakening_palette"]
+  }
+},
+{
+  "type": "mapgen",
+  "nested_mapgen_id": "forest_biome_water_8x8",
+  "object": {
+    "mapgensize": [8, 8],
+    "rows": [
+      "........",
+      ".^.***..",
+      "..****^.",
+      "...****.",
+      ".^^.^I^.",
+      "..**^*..",
+      "...***..",
+      "...*...."
+    ],
+    "palettes": ["awakening_palette"]
+  }
+},
+{
+  "type": "mapgen",
+  "nested_mapgen_id": "forest_biome_shroom_8x8",
+  "object": {
+    "mapgensize": [8, 8],
+    "rows": [
+      "........",
+      ".m.mm...",
+      "..mmmm..",
+      "...mmmm.",
+      "..mmmm..",
+      "...mm...",
+      "........",
+      "........"
+    ],
+    "palettes": ["awakening_palette"]
+  }
+},
+{
+  "type": "mapgen",
+  "nested_mapgen_id": "forest_biome_fungal_8x8",
+  "object": {
+    "mapgensize": [8, 8],
+    "rows": [
+      ".f....f.",
+      "ff.ff...",
+      "..ffff..",
+      "...ffff.",
+      "f.ffff..",
+      "...fff..",
+      "..f.....",
+      "....ff.."
+    ],
+    "palettes": ["awakening_palette"]
+  }
+},
+{
+  "type": "mapgen",
+  "nested_mapgen_id": "forest_biome_birch_8x8",
+  "object": {
+    "mapgensize": [8, 8],
+    "rows": [
+      "......^.",
+      ".^..I...",
+      ".I^^.^..",
+      "..^...^.",
+      "^.I^....",
+      ".^^^..I.",
+      "..^..^..",
+      "........"
+    ],
+    "palettes": ["awakening_palette"],
+    "items": {
+      "^": [{ "item": "materials_forest", "chance": 30 }]
+    }
+  }
+},
+{
+  "type": "mapgen",
+  "nested_mapgen_id": "forest_biome_dog_8x8",
+  "object": {
+    "mapgensize": [8, 8],
+    "rows": [
+      "........",
+      "...MMM..",
+      "..MMMM..",
+      "...MMMM.",
+      "..MMM.M.",
+      "...MMM..",
+      "........",
+      "........"
+    ],
+    "palettes": ["awakening_palette"],
+    "terrain": {
+      "v": "t_grass"
+    },
+    "place_item": [
+      { "item": "dog_seedling", "x": [1, 8], "y": [1, 8], "chance": 40, "repeat": [1, 5] }
+    ],
+    "place_monster": [{ "monster": "mon_forest_sprout", "x": [2, 6], "y": [2, 7], "repeat": [1, 3] }]
+  }
+}]

@@ -207,7 +207,7 @@
     "name": { "str": "forest seedling" },
     "weight": "50 g",
     "color": "brown",
-    "spoils_in": "60 days",
+    "spoils_in": "15 days",
     "comestible_type": "FOOD",
     "looks_like": "egg_bird",
     "symbol": "o",
@@ -217,7 +217,7 @@
     "material": ["dry_plant"],
     "volume": "50 ml",
     "flags": ["INEDIBLE", "RAW"],
-    "rot_spawn": { "group": "GROUP_FOREST_DOG", "chance": 70 }
+    "rot_spawn": { "group": "GROUP_FOREST_SEED", "chance": 70 }
   },
   {
     "type": "ITEM",
@@ -238,7 +238,33 @@
       "menu_text": "Hatch raptor",
       "effect_on_conditions": ["EOC_HATCH_STASIS_EGG"]
     }
-  }
+  },
+  {
+  "type": "ITEM",
+  "subtypes": ["COMESTIBLE"],
+  "id": "egg_bird_naturis",
+  "name": { "str": "bird egg" },
+  "weight": "50 g",
+  "color": "brown",
+  "spoils_in": "10 days",
+  "comestible_type": "FOOD",
+  "looks_like": "egg_bird",
+  "symbol": "o",
+  "quench": 4,
+  "calories": 71,
+  "description": "A nutritious egg laid by a small bird.",
+  "price_postapoc": "65 cent",
+  "material": ["egg"],
+  "volume": "50 ml",
+  "fun": -8,
+  "flags": ["FREEZERBURN", "RAW"],
+  "rot_spawn": { "group": "GROUP_NATURIS_BIRDS", "chance": 30 },
+  "vitamins": [
+    ["iron", "900 μg"],
+    ["calcium", "28 mg"],
+    ["egg_allergen", 1]
+  ]
+}
   
   
 ]

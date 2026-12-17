@@ -137,7 +137,7 @@
     "emit_fields": [
       { "emit_id": "emit_grinding_mark", "delay": "1 s" }
     ],
-    "anger_triggers": ["HURT", "PLAYER_CLOSE", "STALK", "PLAYER_NEAR_BABY", "PLAYER_WEAK", "MATING_SEASON"],
+    "anger_triggers": ["HURT", "PLAYER_CLOSE", "STALK", "PLAYER_WEAK", "MATING_SEASON"],
     "biosignature": { "biosig_item": "fetid_goop", "biosig_timer": 20 },
     "reproduction": { "baby_egg": "egg_rapid_striker", "baby_count": 4, "baby_timer": 20 },
     "baby_flags": ["AUTUMN"],

@@ -102,7 +102,7 @@
     "name": { "str_sp": "fa_s CRYSTAL" },
     "symbol": "=",
     "color": "dark_gray",
-    "description": "a specialized type of ammunition with additional armor penetration.",
+    "description": "A specialized type of ammunition with additional armor penetration.",
     "material": ["steel", "crystal"],
     "longest_side": "43 mm",
     "volume": "160 ml",

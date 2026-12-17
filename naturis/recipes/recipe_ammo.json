@@ -178,7 +178,7 @@
     "subcategory": "CSC_AMMO_RIFLE",
     "skill_used": "fabrication",
     "difficulty": 7,
-    "skills_required": ["gun", 2],
+    "skills_required": ["gun", 3],
     "time": "5 m",
     "batch_time_factors": [60, 5],
     "autolearn": [
@@ -203,9 +203,4 @@
       ]
     ]
   }
-  
-  
-  
-  
-  
 ]

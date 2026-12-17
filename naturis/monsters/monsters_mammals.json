@@ -491,10 +491,65 @@
       "SMALL_HIDER",
       "BELLYUP"
     ]
-  }
-  
-  
-  
-  
-  
+  },
+  {
+    "id": "mon_bird_fire",
+    "type": "MONSTER",
+    "name": { "str": "ashen bird" },
+    "description": "A small, red-and-black bird trailing a tail of ash behind it.",
+    "copy-from": "mon_bird_flying_base",
+    "volume": "103 ml",
+    "weight": "77 g",
+    "color": "red",
+    "reproduction": { "baby_egg": "egg_bird_naturis", "baby_count": 1, "baby_timer": 16 },
+    "harvest": "bird_fire",
+    "biosignature": { "biosig_item": "ash", "biosig_timer": 5 }
+  },
+  {
+  "id": "mon_bird_ice",
+  "type": "MONSTER",
+  "name": { "str": "ice bird" },
+  "description": "A small, blue bird.",
+  "copy-from": "mon_bird_flying_base",
+  "volume": "103 ml",
+  "weight": "77 g",
+  "color": "red",
+  "reproduction": { "baby_egg": "egg_bird_naturis", "baby_count": 1, "baby_timer": 16 },
+  "harvest": "bird_ice",
+  "biosignature": { "biosig_item": "feces_bird", "biosig_timer": 5 }
+},
+{
+  "id": "mon_rainbird",
+  "type": "MONSTER",
+  "name": { "str": "rainbird" },
+  "description": "A large and colorful game bird native to the forests of North America.  Its head and beak are covered in fleshy protuberances.",
+  "default_faction": "small_animal",
+  "bodytype": "bird",
+  "categories": ["WILDLIFE"],
+  "species": ["BIRD"],
+  "volume": "8 L",
+  "weight": "4000 g",
+  "hp": 25,
+  "speed": 100,
+  "material": ["flesh"],
+  "symbol": "v",
+  "color": "red",
+  "aggression": -10,
+  "morale": 25,
+  "melee_dice": 1,
+  "melee_dice_sides": 3,
+  "melee_damage": [{ "damage_type": "cut", "amount": 1 }],
+  "dodge": 2,
+  "families": ["prof_intro_biology", "prof_physiology", "prof_wp_flying", "prof_wp_basic_bird"],
+  "weakpoint_sets": ["wps_bird_body"],
+  "harvest": "bird_small",
+  "special_attacks": [
+    ["PARROT_AT_DANGER", 10]
+  ],
+  "dissect": "dissect_bird_sample_single",
+  "vision_day": 50,
+  "fear_triggers": ["FRIEND_DIED", "FIRE", "HURT"],
+  "biosignature": { "biosig_item": "feces_bird", "biosig_timer": 8 },
+  "flags": ["SEES", "HEARS", "ANIMAL", "PATH_AVOID_DANGER", "WARM", "SMALL_HIDER"]
+}
 ]
