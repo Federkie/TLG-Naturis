@@ -264,7 +264,7 @@
     },
     "symbol": "=",
     "color": "red",
-    "description": "A long feather that nestles warmly in your hand.",
+    "description": "A smal  feather that nestles warmly in your hand.",
     "material": [
       "feather_burning"
     ],
@@ -411,6 +411,7 @@
     "material": [
       "feather_burning"
     ],
+    "light": 1,
     "volume": "550 ml",
     "weight": "3 g",
     "flags": [

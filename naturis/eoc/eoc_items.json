@@ -1,123 +1,149 @@
 [
+{
+  "type": "effect_on_condition",
+  "id": "EOC_HATCH_STASIS_EGG",
+  "effect": [
   {
-    "type": "effect_on_condition",
-    "id": "EOC_HATCH_STASIS_EGG",
-    "effect": [
-    {
-      "u_cast_spell": {
-        "id": "hatch_stasis_egg",
-        "message": "You deactivate the egg's stasis and let the raptor hatch."
-      },
-      "targeted": true
-    }]
+    "u_cast_spell": {
+      "id": "hatch_stasis_egg",
+      "message": "You deactivate the egg's stasis and let the raptor hatch."
+    },
+    "targeted": true
+  }]
+},
+{
+  "type": "effect_on_condition",
+  "id": "EOC_PET_MUTATOR_STATIC",
+  "effect": [
+  {
+    "u_cast_spell": {
+      "id": "mutate_praptor_static",
+      "message": "You inject the solution into your raptor and he mutates!"
+    },
+    "targeted": true
+  }]
+},
+{
+  "type": "effect_on_condition",
+  "id": "EOC_PET_MUTATOR_ICE",
+  "effect": [
+  {
+    "u_cast_spell": {
+      "id": "mutate_praptor_ice",
+      "message": "You inject the solution into your raptor and he mutates!"
+    },
+    "targeted": true
+  }]
+},
+{
+  "type": "effect_on_condition",
+  "id": "EOC_PET_MUTATOR_CRYSTAL",
+  "effect": [
+  {
+    "u_cast_spell": {
+      "id": "mutate_praptor_crystal",
+      "message": "You inject the solution into your raptor and he mutates!"
+    },
+    "targeted": true
+  }]
+},
+{
+  "type": "effect_on_condition",
+  "id": "EOC_PET_MUTATOR_FIRE",
+  "effect": [
+  {
+    "u_cast_spell": {
+      "id": "mutate_praptor_fire",
+      "message": "You inject the solution into your raptor and he mutates!"
+    },
+    "targeted": true
+  }]
+},
+{
+  "type": "effect_on_condition",
+  "id": "EOC_PET_MUTATOR_FOREST",
+  "effect": [
+  {
+    "u_cast_spell": {
+      "id": "mutate_praptor_forest",
+      "message": "You inject the solution into your raptor and he mutates!"
+    },
+    "targeted": true
+  }]
+},
+{
+  "type": "effect_on_condition",
+  "id": "EOC_FOREST_RAPTOR_MUTATION",
+  "effect": [
+  {
+    "u_cast_spell": {
+      "id": "forest_raptor_mutation",
+      "message": "You inject the solution into your raptor and he mutates!"
+    },
+    "targeted": true
+  }]
+},
+{
+  "type": "effect_on_condition",
+  "id": "EOC_HEAL_PET_PROFI",
+  "effect": [
+  {
+    "u_cast_spell": {
+      "id": "heal_pet_3",
+      "message": "You inject the solution into your raptor and his wounds are beginning to close!"
+    },
+    "targeted": true
+  }]
+},
+{
+  "type": "effect_on_condition",
+  "id": "EOC_HEAL_PET",
+  "effect": [
+  {
+    "u_cast_spell": {
+      "id": "heal_pet_2",
+      "message": "You inject the solution into your raptor and his wounds are beginning to close!"
+    },
+    "targeted": true
+  }]
+},
+{
+  "type": "effect_on_condition",
+  "id": "EOC_HEAL_PET_LOW",
+  "effect": [
+  {
+    "u_cast_spell": {
+      "id": "heal_pet",
+      "message": "You inject the solution into your raptor and his wounds are beginning to close!"
+    },
+    "targeted": true
+  }]
+},
+{
+  "type": "effect_on_condition",
+  "id": "EOC_NATURIS_ARCHIVE",
+  "effect": [
+  {
+    "math": [
+      "u_skill_exp('research', 'format': 'percentage') += 65"
+    ]
   },
   {
-    "type": "effect_on_condition",
-    "id": "EOC_PET_MUTATOR_STATIC",
-    "effect": [
-    {
-      "u_cast_spell": {
-        "id": "mutate_praptor_static",
-        "message": "You inject the solution into your raptor and he mutates!"
-      },
-      "targeted": true
-    }]
+    "u_message": "You you are studying the archive and gain research experience."
   },
   {
-    "type": "effect_on_condition",
-    "id": "EOC_PET_MUTATOR_ICE",
-    "effect": [
+    "u_run_inv_eocs": "random",
+    "search_data": [
     {
-      "u_cast_spell": {
-        "id": "mutate_praptor_ice",
-        "message": "You inject the solution into your raptor and he mutates!"
-      },
-      "targeted": true
-    }]
-  },
-  {
-    "type": "effect_on_condition",
-    "id": "EOC_PET_MUTATOR_CRYSTAL",
-    "effect": [
+      "id": "naturis_archive"
+    }],
+    "true_eocs": [
     {
-      "u_cast_spell": {
-        "id": "mutate_praptor_crystal",
-        "message": "You inject the solution into your raptor and he mutates!"
-      },
-      "targeted": true
+      "id": "EOC_NATURIS_ARCHIVE_TRANSFORM",
+      "effect": [
+      {
+        "transform_item": "naturis_archive_used"
+      }]
     }]
-  },
-  {
-    "type": "effect_on_condition",
-    "id": "EOC_PET_MUTATOR_FIRE",
-    "effect": [
-    {
-      "u_cast_spell": {
-        "id": "mutate_praptor_fire",
-        "message": "You inject the solution into your raptor and he mutates!"
-      },
-      "targeted": true
-    }]
-  },
-  {
-    "type": "effect_on_condition",
-    "id": "EOC_PET_MUTATOR_FOREST",
-    "effect": [
-    {
-      "u_cast_spell": {
-        "id": "mutate_praptor_forest",
-        "message": "You inject the solution into your raptor and he mutates!"
-      },
-      "targeted": true
-    }]
-  },
-  {
-    "type": "effect_on_condition",
-    "id": "EOC_FOREST_RAPTOR_MUTATION",
-    "effect": [
-    {
-      "u_cast_spell": {
-        "id": "forest_raptor_mutation",
-        "message": "You inject the solution into your raptor and he mutates!"
-      },
-      "targeted": true
-    }]
-  },
-  {
-    "type": "effect_on_condition",
-    "id": "EOC_HEAL_PET_PROFI",
-    "effect": [
-    {
-      "u_cast_spell": {
-        "id": "heal_pet_3",
-        "message": "You inject the solution into your raptor and his wounds are beginning to close!"
-      },
-      "targeted": true
-    }]
-  },
-  {
-    "type": "effect_on_condition",
-    "id": "EOC_HEAL_PET",
-    "effect": [
-    {
-      "u_cast_spell": {
-        "id": "heal_pet_2",
-        "message": "You inject the solution into your raptor and his wounds are beginning to close!"
-      },
-      "targeted": true
-    }]
-  },
-  {
-    "type": "effect_on_condition",
-    "id": "EOC_HEAL_PET_LOW",
-    "effect": [
-    {
-      "u_cast_spell": {
-        "id": "heal_pet",
-        "message": "You inject the solution into your raptor and his wounds are beginning to close!"
-      },
-      "targeted": true
-    }]
-  }
-  
-]
+  }]
+}]

@@ -65,6 +65,7 @@
         { "item": "scale_forest_dragon", "prob": 5 },
         { "item": "forest_claw", "prob": 2 },
         { "item": "claw_sharp", "prob": 2 },
+        { "item": "forest_enzyme", "prob": 8 },
         { "item": "mushroom_network", "prob": 5 },
         { "item": "shard_crystal", "prob": 10 }
       ]
@@ -239,7 +240,8 @@
       { "item": "monster_hunter_2", "prob": 6 },
       { "item": "id_science", "prob": 1 },
       { "item": "exosleeve_crystal_bash", "prob": 3 },
-      { "item": "gravity_gun", "prob": 2, "charges": [0, 10] }
+      { "item": "arm_amplifier", "prob": 3 },
+      { "item": "gravity_gun", "prob": 2, "charges": [5, 10] }
     ]
   },
   {

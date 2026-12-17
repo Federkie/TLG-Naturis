@@ -1,0 +1,23 @@
+[
+  {
+    "id": "materials_forest",
+    "type": "item_group",
+    "items": [
+      ["bone_curved", 10],
+      ["scale_forest_dragon", 6],
+      ["forest_pearl", 1],
+      ["skull_forest_dragon", 1],
+      ["claw_sharp", 3],
+      ["vegetable_tainted", 6],
+      ["mushroom_network", 7],
+      ["creature_remnant", 5],
+      ["leaves_pink", 12],
+      ["dragon_hair", 3],
+      ["living_wood", 7],
+      ["forest_enzyme", 7]
+    ]
+  }
+  
+  
+  
+]

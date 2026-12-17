@@ -33,7 +33,7 @@
     "type": "overmap_terrain",
     "id": "fairy_ring",
     "vision_levels": "first_glance_forest",
-    "name": " Fairy_ring",
+    "name": "Fairy Ring",
     "sym": "F",
     "color": "i_green",
     "see_cost": "high",
@@ -78,7 +78,7 @@
     "type": "overmap_terrain",
     "id": "hunter_camp",
     "vision_levels": "isolated_building",
-    "name": " Hunter_Camp",
+    "name": "Hunter Camp",
     "sym": "F",
     "color": "i_green",
     "see_cost": "high",
@@ -402,6 +402,18 @@
   "type": "overmap_terrain",
   "id": "naturis_lab_3_se",
   "copy-from": "naturis_lab_1_0"
+},
+{
+  "type": "overmap_terrain",
+  "id": "forest_biome_small",
+  "name": "forest biome",
+  "looks_like": "forest_thick",
+  "copy-from": "generic_forest",
+  "vision_levels": "blends_till_details",
+  "sym": "F",
+  "color": "green",
+  "see_cost": "high",
+  "flags": ["RISK_EXTREME", "REQUIRES_PREDECESSOR"]
 }
   
   

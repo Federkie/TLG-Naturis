@@ -437,7 +437,7 @@
     "description": "The young of a forest raptor, it’s more afraid of you than you are of it.",
     "default_faction": "forest",
     "bodytype": "kangoroo",
-    "species": ["REPTILE"],
+    "species": ["RAPTOR"],
     "volume": "25 L",
     "weight": "33958 g",
     "hp": 45,

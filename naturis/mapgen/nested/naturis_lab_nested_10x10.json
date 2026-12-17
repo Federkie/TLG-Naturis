@@ -2,7 +2,6 @@
 {
   "type": "mapgen",
   "nested_mapgen_id": "naturis_lab_10x10_bedroom_se",
-  "weight": 150,
   "object": {
     "mapgensize": [10, 10],
     "rows": [
@@ -33,7 +32,6 @@
 {
   "type": "mapgen",
   "nested_mapgen_id": "naturis_lab_10x10_showers_se",
-  "weight": 150,
   "object": {
     "mapgensize": [10, 10],
     "rows": [
@@ -62,7 +60,6 @@
 {
   "type": "mapgen",
   "nested_mapgen_id": "naturis_lab_10x10_kitchen_se",
-  "weight": 150,
   "object": {
     "mapgensize": [10, 10],
     "rows": [
@@ -93,7 +90,6 @@
   {
   "type": "mapgen",
   "nested_mapgen_id": "naturis_lab_10x10_lab",
-  "weight": 150,
   "object": {
     "mapgensize": [10, 10],
     "rows": [
@@ -122,7 +118,6 @@
 {
   "type": "mapgen",
   "nested_mapgen_id": "naturis_lab_10x10_office_se",
-  "weight": 150,
   "object": {
     "mapgensize": [10, 10],
     "rows": [
@@ -146,7 +141,6 @@
 {
   "type": "mapgen",
   "nested_mapgen_id": "naturis_lab_10x10_science",
-  "weight": 150,
   "object": {
     "mapgensize": [10, 10],
     "rows": [

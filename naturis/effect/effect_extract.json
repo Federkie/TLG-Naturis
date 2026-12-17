@@ -54,7 +54,7 @@
     "max_duration": "25 minutes",
     "max_intensity": 1,
     "base_mods": {
-      "speed_mod": [40]
+      "speed_mod": [30]
     }
   },
   {

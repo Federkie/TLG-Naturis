@@ -606,6 +606,7 @@
     "category": "weapons",
     "name": { "str": "improved claw knife" },
     "description": "A simple knife, fashioned from the claw of a raptor. An improved grip ensures more precise attacks.",
+    "looks_like": "claw_knife",
     "volume": "325 ml",
     "weight": "330 g",
     "longest_side": "39 cm",

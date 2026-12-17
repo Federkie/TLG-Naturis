@@ -2,7 +2,6 @@
   {
     "type": "mapgen",
     "nested_mapgen_id": "naturis_lab_8x8_security_se",
-    "weight": 150,
     "object": {
       "mapgensize": [8, 8],
       "rows": [
@@ -28,7 +27,6 @@
   {
     "type": "mapgen",
     "nested_mapgen_id": "naturis_lab_8x8_security_se_2",
-    "weight": 150,
     "object": {
       "mapgensize": [8, 8],
       "rows": [
@@ -54,7 +52,6 @@
   {
     "type": "mapgen",
     "nested_mapgen_id": "naturis_lab_8x8_golf",
-    "weight": 150,
     "object": {
       "mapgensize": [8, 8],
       "rows": [
@@ -83,7 +80,6 @@
   {
     "type": "mapgen",
     "nested_mapgen_id": "naturis_lab_8x8_meditation",
-    "weight": 150,
     "object": {
       "mapgensize": [8, 8],
       "rows": [
@@ -115,7 +111,6 @@
   {
     "type": "mapgen",
     "nested_mapgen_id": "naturis_lab_8x8_chemicals",
-    "weight": 150,
     "object": {
       "mapgensize": [8, 8],
       "rows": [
@@ -137,7 +132,6 @@
   {
     "type": "mapgen",
     "nested_mapgen_id": "naturis_lab_8x8_burn",
-    "weight": 150,
     "object": {
       "mapgensize": [8, 8],
       "rows": [
@@ -159,7 +153,6 @@
   {
   "type": "mapgen",
   "nested_mapgen_id": "naturis_lab_8x8_research",
-  "weight": 150,
   "object": {
     "mapgensize": [8, 8],
     "rows": [
@@ -185,7 +178,6 @@
 {
   "type": "mapgen",
   "nested_mapgen_id": "naturis_lab_8x8_research_02",
-  "weight": 150,
   "object": {
     "mapgensize": [8, 8],
     "rows": [

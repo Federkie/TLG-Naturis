@@ -4,9 +4,8 @@
 
 The research skill is one of the core components of this mod. It influences what the player can craft, expands the functionality of the field scanner, and enables the further development of the pet raptors.
 
-This skill is leveled up by crafting and using various research files. These can be created from a "Naturis sample", which is obtained by using the "dissect" function on Naturis corpses. The amount of experience gained varies depending on the sample.
-The basic research file only provides experience up to skill level 3, whereas higher tier files have no level cap.
-The most valuable ones are so called "apex research files." These can additionally unlock special recipes.
+This skill gains experience through prepared natural samples. These can be found in the "Research" section of the crafting menu. Once crafted, the samples can then be used in the "Practice" section to level up the skill.
+Later in the game, Apex Research Files can be crafted, these provide experience directly and can unlock new recipes.
 
 ## Field Scanner
 

@@ -1,31 +1,32 @@
 [
   {
-    "id": "mon_static_thunder_raptor",
+    "id": "mon_crystal_prism_raptor",
     "type": "MONSTER",
-    "name": { "str": "thunder raptor", "str_pl": "thunder raptors" },
+    "name": { "str": "prism raptor", "str_pl": "prism raptors" },
     "description": "A large, upright walking lizard with powerful hind legs. Its eyes appear alert, but not aggressive. Once tamed, it would surely make a loyal companion.",
     "default_faction": "forest",
     "bodytype": "kangoroo",
     "categories": ["WILDLIFE"],
-    "species": ["REPTILE"],
+    "species": ["RAPTOR"],
+    "looks_like": "mon_crystal_raptor",
     "volume": "455000 ml",
     "weight": "460 kg",
-    "hp": 260,
-    "speed": 230,
+    "hp": 220,
+    "speed": 240,
     "attack_cost": 200,
     "material": ["flesh"],
     "symbol": "R",
     "color": "brown",
-    "morale": 80,
+    "morale": 100,
     "aggression": 20,
     "aggro_character": false,
-    "melee_skill": 6,
-    "melee_dice": 3,
+    "melee_skill": 5,
+    "melee_dice": 2,
     "melee_dice_sides": 5,
     "vision_day": 32,
-    "vision_night": 4,
-    "melee_damage": [{ "damage_type": "cut", "amount": 4 }],
-    "dodge": 3,
+    "vision_night": 6,
+    "melee_damage": [{ "damage_type": "cut", "amount": 2 }],
+    "dodge": 4,
     "stomach_size": 9000,
     "regenerates": 0,
     "regeneration_modifiers": [
@@ -33,7 +34,7 @@
     ],
     "path_settings": { "max_dist": 20, "avoid_dangerous_fields": true, "avoid_sharp": true },
     "anger_triggers": ["FRIEND_ATTACKED", "HURT"],
-    "fear_triggers": ["SOUND"],
+    "fear_triggers": ["FIRE", "SOUND"],
     "placate_triggers": ["PLAYER_WEAK"],
     "dissect": "dissect_naturis_sample_normal",
     "families": ["prof_intro_biology", "prof_physiology", "prof_field_research", "prof_wp_mythic"],
@@ -56,21 +57,33 @@
           }
         }
       },
-      {
-        "id": "cut_throat",
-        "cooldown": 10,
-        "condition": {
-          "not": {
-            "u_has_effect": "maimed_claw"
-          }
-        }
-      },
+      { "id": "tail_club" },
       {
         "id": "bite_grab",
         "cooldown": 20,
-        "damage_max_instance": [{ "damage_type": "stab", "amount": 15, "armor_multiplier": 0.1 }],
+        "damage_max_instance": [{ "damage_type": "stab", "amount": 20, "armor_multiplier": 0.1 }],
         "effects": [{ "id": "venom_dmg", "duration": 1200 }, { "id": "venom_weaken", "duration": 3000 }],
         "infection_chance": 30
+      },
+      {
+        "id": "laser_claw",
+        "type": "spell",
+        "spell_data": { "id": "laser_claw" },
+        "monster_message": "The %s strikes with its charged claws!",
+        "cooldown": 15,
+        "condition": {
+          "u_has_effect": "extra_spell"
+        }
+      },
+      {
+        "id": "laser_beam",
+        "type": "spell",
+        "spell_data": { "id": "laser_beam" },
+        "monster_message": "The %s fires a concentrated beam!",
+        "cooldown": 15,
+        "condition": {
+          "u_has_effect": "extra_spell_2"
+        }
       }
     ],
     "emit_fields": [
@@ -83,7 +96,7 @@
       "feed": "The %s seems to like you!  It lets you pat its head and seems friendly.",
       "pet": "The %s snaps briefly at you before nestling his head against your chest."
     },
-    "mountable_weight_ratio": 0.35,
+    "mountable_weight_ratio": 0.33,
     "flags": [
       "SEES",
       "HEARS",
@@ -94,42 +107,43 @@
       "PET_MOUNTABLE",
       "PATH_AVOID_DANGER",
       "WARM",
-      "SPELL_EXTRA",
       "EATS",
+      "SPELL_EXTRA",
       "SWIMS",
       "CORNERED_FIGHTER",
       "BELLYUP",
       "GOODHEARING"
     ],
-    "armor": { "bash": 4, "cut": 6, "bullet": 4, "electric": 20 }
+    "armor": { "bash": 3, "cut": 12, "bullet": 2, "electric": 4 }
   },
   {
-    "id": "mon_static_tempest_raptor",
+    "id": "mon_crystal_resonance_raptor",
     "type": "MONSTER",
-    "name": { "str": "tempest raptor", "str_pl": "tempest raptors" },
+    "name": { "str": "resonance raptor", "str_pl": "resonance raptors" },
     "description": "A large, upright walking lizard with powerful hind legs. Its eyes appear alert, but not aggressive. Once tamed, it would surely make a loyal companion.",
     "default_faction": "forest",
     "bodytype": "kangoroo",
     "categories": ["WILDLIFE"],
-    "species": ["REPTILE"],
+    "species": ["RAPTOR"],
+    "looks_like": "mon_crystal_raptor",
     "volume": "455000 ml",
     "weight": "460 kg",
     "hp": 260,
-    "speed": 230,
+    "speed": 220,
     "attack_cost": 200,
     "material": ["flesh"],
     "symbol": "R",
     "color": "brown",
-    "morale": 80,
-    "aggression": 20,
+    "morale": 100,
+    "aggression": 30,
     "aggro_character": false,
-    "melee_skill": 6,
-    "melee_dice": 3,
-    "melee_dice_sides": 5,
+    "melee_skill": 5,
+    "melee_dice": 2,
+    "melee_dice_sides": 6,
     "vision_day": 32,
     "vision_night": 4,
     "melee_damage": [{ "damage_type": "cut", "amount": 4 }],
-    "dodge": 3,
+    "dodge": 4,
     "stomach_size": 9000,
     "regenerates": 0,
     "regeneration_modifiers": [
@@ -137,7 +151,7 @@
     ],
     "path_settings": { "max_dist": 20, "avoid_dangerous_fields": true, "avoid_sharp": true },
     "anger_triggers": ["FRIEND_ATTACKED", "HURT"],
-    "fear_triggers": ["SOUND"],
+    "fear_triggers": ["FIRE"],
     "placate_triggers": ["PLAYER_WEAK"],
     "dissect": "dissect_naturis_sample_normal",
     "families": ["prof_intro_biology", "prof_physiology", "prof_field_research", "prof_wp_mythic"],
@@ -146,8 +160,7 @@
     "biosignature": { "biosig_item": "feces_manure", "biosig_timer": 20 },
     "chat_topics": ["TALK_RAPTOR_EXPANDED"],
     "special_attacks": [
-      ["EAT_CARRION", 100],
-      {
+      ["EAT_CARRION", 100], {
         "id": "raptor_idle_sound",
         "type": "spell",
         "spell_data": { "id": "raptor_idle_sound" },
@@ -161,21 +174,36 @@
         }
       },
       {
-        "id": "cut_throat",
-        "cooldown": 10,
+        "id": "bite_grab",
+        "cooldown": 20,
+        "damage_max_instance": [{ "damage_type": "stab", "amount": 20, "armor_multiplier": 0.1 }],
+        "effects": [{ "id": "venom_dmg", "duration": 1200 }, { "id": "venom_weaken", "duration": 3000 }],
+        "infection_chance": 30
+      },
+      {
+        "id": "resonance_beam",
+        "type": "spell",
+        "spell_data": { "id": "resonance_beam" },
+        "monster_message": "The %s lets out a loud scream!",
+        "cooldown": 20,
         "condition": {
-          "not": {
-            "u_has_effect": "maimed_claw"
-          }
+          "u_has_effect": "extra_spell"
         }
       },
       {
-        "id": "bite_grab",
-        "cooldown": 20,
-        "damage_max_instance": [{ "damage_type": "stab", "amount": 15, "armor_multiplier": 0.1 }],
-        "effects": [{ "id": "venom_dmg", "duration": 1200 }, { "id": "venom_weaken", "duration": 3000 }],
-        "infection_chance": 30
+        "id": "resonance_shield",
+        "type": "spell",
+        "spell_data": { "id": "resonance_shield" },
+        "monster_message": "The %s protects his self with a crystal aura.",
+        "cooldown": 60,
+        "allow_no_target": true,
+        "condition": {
+          "and": [{ "not": { "u_has_effect": "effect_resonance_shield" } }, { "u_has_effect": "extra_spell_2" }, {
+            "math": ["u_hp('ALL') <= 80"]
+          }]
+        }
       }
+      
     ],
     "emit_fields": [
     {
@@ -187,7 +215,7 @@
       "feed": "The %s seems to like you!  It lets you pat its head and seems friendly.",
       "pet": "The %s snaps briefly at you before nestling his head against your chest."
     },
-    "mountable_weight_ratio": 0.35,
+    "mountable_weight_ratio": 0.33,
     "flags": [
       "SEES",
       "HEARS",
@@ -205,43 +233,44 @@
       "BELLYUP",
       "GOODHEARING"
     ],
-    "armor": { "bash": 5, "cut": 7, "bullet": 3, "electric": 20 }
+    "armor": { "bash": 2, "cut": 10, "bullet": 2, "electric": 6 }
   },
   {
-    "id": "mon_static_singularity_raptor",
+    "id": "mon_crystal_genesis_raptor",
     "type": "MONSTER",
-    "name": { "str": "singularity raptor", "str_pl": "singularity raptors" },
+    "name": { "str": "genesis raptor", "str_pl": "genesis raptors" },
     "description": "A large, upright walking lizard with powerful hind legs. Its eyes appear alert, but not aggressive. Once tamed, it would surely make a loyal companion.",
     "default_faction": "forest",
     "bodytype": "kangoroo",
     "categories": ["WILDLIFE"],
-    "species": ["REPTILE"],
+    "species": ["RAPTOR"],
+    "looks_like": "mon_crystal_raptor",
     "volume": "455000 ml",
-    "weight": "460 kg",
-    "hp": 260,
-    "speed": 230,
-    "attack_cost": 200,
+    "weight": "490 kg",
+    "hp": 280,
+    "speed": 200,
+    "attack_cost": 190,
     "material": ["flesh"],
     "symbol": "R",
     "color": "brown",
-    "morale": 80,
+    "morale": 150,
     "aggression": 20,
     "aggro_character": false,
     "melee_skill": 6,
-    "melee_dice": 3,
-    "melee_dice_sides": 5,
+    "melee_dice": 2,
+    "melee_dice_sides": 8,
     "vision_day": 32,
     "vision_night": 4,
-    "melee_damage": [{ "damage_type": "cut", "amount": 4 }],
-    "dodge": 3,
-    "stomach_size": 9000,
+    "melee_damage": [{ "damage_type": "cut", "amount": 2 }],
+    "dodge": 1,
+    "stomach_size": 9500,
     "regenerates": 0,
     "regeneration_modifiers": [
       ["critter_well_fed", 3]
     ],
     "path_settings": { "max_dist": 20, "avoid_dangerous_fields": true, "avoid_sharp": true },
     "anger_triggers": ["FRIEND_ATTACKED", "HURT"],
-    "fear_triggers": ["SOUND"],
+    "fear_triggers": ["FIRE"],
     "placate_triggers": ["PLAYER_WEAK"],
     "dissect": "dissect_naturis_sample_normal",
     "families": ["prof_intro_biology", "prof_physiology", "prof_field_research", "prof_wp_mythic"],
@@ -265,20 +294,31 @@
         }
       },
       {
-        "id": "cut_throat",
-        "cooldown": 10,
+        "id": "bite_grab",
+        "cooldown": 20,
+        "damage_max_instance": [{ "damage_type": "stab", "amount": 20, "armor_multiplier": 0.1 }],
+        "effects": [{ "id": "venom_dmg", "duration": 1200 }, { "id": "venom_weaken", "duration": 3000 }],
+        "infection_chance": 30
+      },
+      {
+        "id": "heavy_stomp",
+        "type": "spell",
+        "spell_data": { "id": "heavy_stomp" },
+        "monster_message": "The %s stamps forcefully onto the ground!",
+        "cooldown": 15,
         "condition": {
-          "not": {
-            "u_has_effect": "maimed_claw"
-          }
+          "u_has_effect": "extra_spell"
         }
       },
       {
-        "id": "bite_grab",
-        "cooldown": 20,
-        "damage_max_instance": [{ "damage_type": "stab", "amount": 15, "armor_multiplier": 0.1 }],
-        "effects": [{ "id": "venom_dmg", "duration": 1200 }, { "id": "venom_weaken", "duration": 3000 }],
-        "infection_chance": 30
+        "id": "create_crystals_cone",
+        "type": "spell",
+        "spell_data": { "id": "create_crystals_cone" },
+        "monster_message": "The %s lets crystals grow!",
+        "cooldown": 40,
+        "condition": {
+          "u_has_effect": "extra_spell_2"
+        }
       }
     ],
     "emit_fields": [
@@ -291,7 +331,7 @@
       "feed": "The %s seems to like you!  It lets you pat its head and seems friendly.",
       "pet": "The %s snaps briefly at you before nestling his head against your chest."
     },
-    "mountable_weight_ratio": 0.35,
+    "mountable_weight_ratio": 0.36,
     "flags": [
       "SEES",
       "HEARS",
@@ -309,8 +349,9 @@
       "BELLYUP",
       "GOODHEARING"
     ],
-    "armor": { "bash": 5, "cut": 8, "bullet": 4, "electric": 25 }
+    "armor": { "bash": 9, "cut": 14, "bullet": 6, "electric": 6 }
   }
+  
   
   
   

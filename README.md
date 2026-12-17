@@ -34,3 +34,6 @@ Rather than existing alongside the main game, naturis is intended to integrate s
 2. Unzip the file in the 'data\mods' directory
 Note: In either case it is recommended that, if updating the mod, to delete the older version of the folder rather than just dumping the new one onto the old one.
 
+## Extras
+The "extras" folder contains optional additional files that must be manually installed and activated separately from the mod. Instructions are included within the folder.
+

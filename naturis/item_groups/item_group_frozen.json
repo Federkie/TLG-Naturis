@@ -1,0 +1,16 @@
+[
+  {
+    "id": "materials_frozen",
+    "type": "item_group",
+    "items": [
+      ["shard_ice", 5],
+      ["stone_frozen", 3],
+      ["claw_frozen", 3],
+      ["bone_frozen", 4],
+      ["perennial_ice", 3],
+      ["creature_remnant", 2],
+      ["ice_petals", 5],
+      ["ice_fang", 1]
+    ]
+  }
+]

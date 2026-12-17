@@ -1,4 +1,4 @@
-# TLG-Naturis
+# CTLG-Naturis
 
 Current features:
 
@@ -10,7 +10,6 @@ Current features:
 - field scanner
 - crystal-tipped arrow
 - 3
-- naturis research dossier
 - raptorfood
 - crystal alloy
 - frostclaw
@@ -125,6 +124,8 @@ Current features:
 - shiny sphere
 - glow fox
 - exploding rabbit
+- ashen bird
+- forest sprout
 
 ## Raptor Mutations
 - ancient thorn raptor
@@ -146,7 +147,7 @@ Weapons:
 - forest rifle (+ recipe)
 - disk crossbow (+recipe)
 - rooted sword (WIP)
-- gravity revolver (debug only, WIP)
+- gravity revolver (loot only)
 - regenerating staff (+ recipe)
 - permafrost cleaver (+ recipe)
 - claw staff (+ recipe)
@@ -164,6 +165,7 @@ Weapons:
 - raptor longbow (+ recipe)
 - root circuit rifle (+ recipe)
 - bone cudgel (+ recipe)
+- improved claw knife (+ recipe)
 
 Ammo:
 - cutting disk (+ recipe)
@@ -171,7 +173,8 @@ Ammo:
 - fa_r heat (+ recipe)
 - fa_r leaves (+ recipe)
 - crystal tipped arrow (+recipe)
-- fa_s CRYSTAL
+- fa_s CRYSTAL (+ recipe)
+- crystal growth round
 
 
 Armor:
@@ -186,6 +189,8 @@ Armor:
 - raptor leather armor (pet)
 - raptor iron armor (pet)
 - raptor saddlebag (pet)
+- arm amplifier (loot only)
+- crystal ExoSleeve (loot only)
 
 Books:
 - alternative medicine
@@ -229,9 +234,12 @@ Samples:
 - preserved naturis sample small (+ recipe)
 - preserved naturis sample normal (+ recipe)
 - preserved naturis sample (apex + recipe)
-- naturis samole small
+- naturis sample small
 - naturis sample normal
 - naturia sample apex
+- small prepared sample
+- prepared sample
+- prepared apex sample
 
 
 Extracts:
@@ -239,6 +247,7 @@ Extracts:
 - dormant seed extract (+ recipe)
 - enhanced stamina ectract (+ recipe)
 - invigorating extract (+ recipe)
+- thermal extract (+ recipe)
 
 New materials:
 - thorn skin
@@ -298,6 +307,7 @@ New materials:
 ## New professions:
 - wildstalker
 - wannabe explorer
+- raptor researcher
 
 
 ## New proficiencies:
@@ -307,6 +317,10 @@ New materials:
 - scaleworking
 - field research
 - biological extraction
+- raptor care
+- raptor friendship
+- sample preperation
+- anatomy of mythical beast
 
 
 
@@ -364,6 +378,7 @@ With its own lab finale.
 - static material line
 - fire material line
 - swamp expansion
+- expanded lore
 
 ## Known Issues
 - Rooted egg has no function.

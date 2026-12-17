@@ -191,7 +191,7 @@
     "volume": "70 L",
     "weight": "50000 g",
     "hp": 170,
-    "speed": 150,
+    "speed": 100,
     "stomach_size": 800,
     "material": ["flesh"],
     "symbol": "r",

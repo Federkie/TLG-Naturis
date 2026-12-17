@@ -1,13 +1,13 @@
 [
   {
-    "id": "mon_fire_blaze_raptor",
+    "id": "mon_static_thunder_raptor",
     "type": "MONSTER",
-    "name": { "str": "blaze raptor", "str_pl": "blaze raptors" },
+    "name": { "str": "thunder raptor", "str_pl": "thunder raptors" },
     "description": "A large, upright walking lizard with powerful hind legs. Its eyes appear alert, but not aggressive. Once tamed, it would surely make a loyal companion.",
     "default_faction": "forest",
     "bodytype": "kangoroo",
     "categories": ["WILDLIFE"],
-    "species": ["REPTILE"],
+    "species": ["RAPTOR"],
     "volume": "455000 ml",
     "weight": "460 kg",
     "hp": 260,
@@ -94,24 +94,24 @@
       "PET_MOUNTABLE",
       "PATH_AVOID_DANGER",
       "WARM",
-      "EATS",
       "SPELL_EXTRA",
+      "EATS",
       "SWIMS",
       "CORNERED_FIGHTER",
       "BELLYUP",
       "GOODHEARING"
     ],
-    "armor": { "bash": 5, "cut": 8, "bullet": 4, "electric": 2 }
+    "armor": { "bash": 4, "cut": 6, "bullet": 4, "electric": 20 }
   },
   {
-    "id": "mon_fire_obsidian_raptor",
+    "id": "mon_static_tempest_raptor",
     "type": "MONSTER",
-    "name": { "str": "obsidian raptor", "str_pl": "obsidian raptors" },
+    "name": { "str": "tempest raptor", "str_pl": "tempest raptors" },
     "description": "A large, upright walking lizard with powerful hind legs. Its eyes appear alert, but not aggressive. Once tamed, it would surely make a loyal companion.",
     "default_faction": "forest",
     "bodytype": "kangoroo",
     "categories": ["WILDLIFE"],
-    "species": ["REPTILE"],
+    "species": ["RAPTOR"],
     "volume": "455000 ml",
     "weight": "460 kg",
     "hp": 260,
@@ -198,24 +198,24 @@
       "PET_MOUNTABLE",
       "PATH_AVOID_DANGER",
       "WARM",
-      "SPELL_EXTRA",
       "EATS",
+      "SPELL_EXTRA",
       "SWIMS",
       "CORNERED_FIGHTER",
       "BELLYUP",
       "GOODHEARING"
     ],
-    "armor": { "bash": 6, "cut": 9, "bullet": 2, "electric": 2 }
+    "armor": { "bash": 5, "cut": 7, "bullet": 3, "electric": 20 }
   },
   {
-    "id": "mon_fire_solaris_raptor",
+    "id": "mon_static_singularity_raptor",
     "type": "MONSTER",
-    "name": { "str": "solaris raptor", "str_pl": "solaris raptors" },
+    "name": { "str": "singularity raptor", "str_pl": "singularity raptors" },
     "description": "A large, upright walking lizard with powerful hind legs. Its eyes appear alert, but not aggressive. Once tamed, it would surely make a loyal companion.",
     "default_faction": "forest",
     "bodytype": "kangoroo",
     "categories": ["WILDLIFE"],
-    "species": ["REPTILE"],
+    "species": ["RAPTOR"],
     "volume": "455000 ml",
     "weight": "460 kg",
     "hp": 260,
@@ -309,7 +309,7 @@
       "BELLYUP",
       "GOODHEARING"
     ],
-    "armor": { "bash": 8, "cut": 9, "bullet": 5, "electric": 2 }
+    "armor": { "bash": 5, "cut": 8, "bullet": 4, "electric": 25 }
   }
   
   
