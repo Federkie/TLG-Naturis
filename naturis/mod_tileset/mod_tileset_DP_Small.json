@@ -55,8 +55,8 @@
       { "id": "claw_knife", "fg": 37, "rotates": false },
       { "id": "cudgel_bone", "fg": 38, "rotates": false },
       { "id": "mon_bird_ice", "fg": 39, "rotates": false },
-      { "id": "mon_bird_fire", "fg": 41, "rotates": false },
-      { "id": "chipped_ice", "fg": 42, "rotates": false }
+      { "id": "mon_bird_fire", "fg": 40, "rotates": false },
+      { "id": "chipped_ice", "fg": 41, "rotates": false }
     ],
     "sprite_width": 20,
     "sprite_height": 20
