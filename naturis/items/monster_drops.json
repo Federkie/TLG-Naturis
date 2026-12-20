@@ -414,6 +414,11 @@
     "light": 1,
     "volume": "550 ml",
     "weight": "3 g",
+    "countdown_interval": "9 days",
+    "countdown_action": {
+      "type": "transform",
+      "target": "ash"
+  },
     "flags": [
       "SLEEP_AID"
     ]
