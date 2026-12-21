@@ -38,5 +38,5 @@
         { "group": "GROUP_BIRD_SPELL", "x": [2, 21], "y": [2, 21], "chance": 60, "repeat": [3, 7] }
       ]
     }
-  }
-        ]
+  }  
+]
