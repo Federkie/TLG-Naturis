@@ -6,24 +6,29 @@
     " ": "t_open_air",
     ".": [
       ["t_grass", 3],
-      ["t_grass_dead", 1],
+      ["t_grass_dead", 5],
       ["t_grass_long", 1]
     ],
     "-": [
       ["t_lava", 1],
-      ["t_rock", 12],
-      ["t_dirt_rocky", 2]
+      ["t_dirt", 10],
+      ["t_dirt_rocky", 8]
     ],
     "'": "t_sand",
+    "3": "t_dirt",
+    "t": [
+      ["t_tree_burned", 2],
+      ["t_dirtmound", 1]
+      ],
     ",": "t_lava",
     "*": "t_rock",
     "S": "t_ladder_up",
     "s": "t_ladder_down",
     "^": [
-      ["t_underbrush", 2],
-      ["t_shrub", 2],
-      ["t_moss", 2],
-      ["t_fern", 1]
+      ["t_underbrush", 5],
+      ["t_shrub", 4],
+      ["t_moss", 4],
+      ["t_fern", 3]
     ],
     "D": [
       ["t_door_locked_interior", 1],
@@ -44,5 +49,12 @@
       ["f_obelisk_big_glow", 1],
       ["f_null", 2]
     ]
-  }
+  },
+    "3": [
+      ["f_boulder_small", 3],
+      ["f_rubble_rock", 4],
+      ["f_boulder_medium", 2],
+      ["f_boulder_large", 1],
+      ["f_null", 50]
+    ]
 }]
