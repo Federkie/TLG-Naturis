@@ -50,4 +50,4 @@ Note: In either case it is recommended that, if updating the mod, to delete the 
 
 ## Credits
 The concept and code of the extraction system and the achievements are based on the [Mystical Innawood](https://github.com/Standing-Storm/mystical-innawood)
-mod by @Standing-Storm
+mod by Standing-Storm
