@@ -10,6 +10,7 @@ Naturis adds a range of creatures and gives players new reasons to explore the w
 <p align="center">
   <img src="naturis/screenshots/bird.png" width="30">
 </p>
+
 - **New creatures:** A variety of new creatures, each with their own traits and abilities. Many of them have several states that can be triggered.
 <img src="naturis/screenshots/dog.jpg" width="600">
 
