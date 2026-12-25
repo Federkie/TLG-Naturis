@@ -11,7 +11,7 @@ Naturis adds a range of creatures and gives players new reasons to explore the w
   <img src="naturis/screenshots/bird.png" width="30">
 </p>
 - **New creatures:** A variety of new creatures, each with their own traits and abilities. Many of them have several states that can be triggered.
-<img src="screenshots/dog.jpg" width="600">
+<img src="naturis/screenshots/dog.jpg" width="600">
 
 - **A living ecosystem:** Creatures can hunt, feed, defend themselves, lay eggs, and compete with other species.
 
@@ -22,7 +22,7 @@ Naturis adds a range of creatures and gives players new reasons to explore the w
 - **Crafting:** Use monster materials alongside existing items and resources to make weapons, equipment, tools, and other useful gear.
 
 - **New places to explore:** Discover abandoned hunting sites, overgrown structures, nests, and unusual natural formations. Right up to an independent laboratory.
-<img src="screenshots/lab_2.jpg" width="600">
+<img src="naturis/screenshots/lab_2.jpg" width="600">
 
 - **Pets:** Hatch raptors, raise them, and have them fight by your side. They provide the player with various bonuses, can learn new abilities, and feature their own unique mutations.
 <img src="screenshots/raptor.jpg" width="600">
