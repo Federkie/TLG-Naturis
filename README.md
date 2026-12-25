@@ -1,6 +1,6 @@
 # Naturis
 <p align="center">
-  <img src="screenshots/feather.png" width="30">
+  <img src="naturis/screenshots/feather.png" width="30">
 </p>
 After civilization has vanished, nature reclaims the world. Mysterious new creatures spread throughout the wilderness, carving out a new habitat for themselves, while humanity is increasingly pushed aside.
 
@@ -8,7 +8,7 @@ Naturis adds a range of creatures and gives players new reasons to explore the w
 
 ### What this mod adds
 <p align="center">
-  <img src="screenshots/bird.png" width="30">
+  <img src="naturis/screenshots/bird.png" width="30">
 </p>
 - **New creatures:** A variety of new creatures, each with their own traits and abilities. Many of them have several states that can be triggered.
 <img src="screenshots/dog.jpg" width="600">
@@ -29,7 +29,7 @@ Naturis adds a range of creatures and gives players new reasons to explore the w
 
 ### The idea behind Naturis
 <p align="center">
-  <img src="screenshots/sword.png" width="30">
+  <img src="naturis/screenshots/sword.png" width="30">
 </p>
 The goal is to make the creatures feel like part of the world rather than just another type of enemy. They should have their own habitats, interact with other wildlife, and make the wilderness more dangerous and interesting to explore.
 
