@@ -16,6 +16,10 @@
     ],
     "'": "t_sand",
     "3": "t_dirt",
+<<<<<<< HEAD
+    "4": "t_flower_fire",
+=======
+>>>>>>> 35429007779a0c25886ea7533ce86e0268412722
     "t": [
       ["t_tree_burned", 2],
       ["t_dirtmound", 1]

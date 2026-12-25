@@ -99,7 +99,19 @@
     "symbol": "=",
     "material": ["crystal"],
     "color": "white"
-  }
-  
-  
+  },
+  {
+  "id": "emberseed",
+  "type": "ITEM",
+  "name": { "str_sp": "emberseed" },
+  "category": "chems",
+  "flags": ["GEMSTONE"],
+  "description": "A small, inconspicuous seed capsule. Its rough surface feels cool and hard.",
+  "weight": "2 g",
+  "volume": "3 ml",
+  "price_postapoc": "500 USD",
+  "symbol": "=",
+  "material": ["crystal"],
+  "color": "red"
+}
 ]

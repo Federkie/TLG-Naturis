@@ -1,0 +1,26 @@
+[
+{
+  "id": "achievement_naturis_monkill_ice_former",
+  "type": "achievement",
+  "name": { "str": "<color_green>(Naturis)</color> Cold as Ice" },
+  "description": "Unfreeze the land.",
+  "requirements": [{ "event_statistic": "num_avatar_naturis_monkill_ice_former", "is": ">=", "target": 1, "visible": "never" }]
+},
+{
+  "id": "num_avatar_naturis_monkill_ice_former",
+  "type": "event_statistic",
+  "stat_type": "count",
+  "event_transformation": "avatar_naturis_monkill_ice_former"
+},
+{
+  "id": "avatar_naturis_monkill_ice_former",
+  "type": "event_transformation",
+  "event_type": "character_kills_monster",
+  "value_constraints": {
+    "killer": { "equals_statistic": "avatar_id" },
+    "victim_type": {
+      "equals": ["mtype_id", "mon_ice_former"]
+    }
+  },
+  "drop_fields": ["victim_type"]
+}]

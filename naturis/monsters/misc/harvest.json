@@ -507,5 +507,13 @@
     { "drop": "feather", "type": "skin", "mass_ratio": 0.01 },
     { "drop": "shard_ice", "type": "skin", "mass_ratio": 0.005 }
   ]
+},
+{
+  "id": "t_flower_fire_harvested",
+  "type": "harvest",
+  "message": "You pick one of the seeds from the plant.",
+  "entries": [
+    { "drop": "emberseed", "base_num": [1, 1], "difficulty": 0 }
+  ]
 }
 ]

@@ -1,5 +1,4 @@
 [
-  
   {
     "type": "palette",
     "id": "awakening_palette",
@@ -45,7 +44,7 @@
       ],
       "2": [
         ["t_growing_dog", 1],
-        ["t_fungal_deposit", 3],
+        ["t_fungal_deposit", 2],
         ["t_pink_flowers", 4]
       ],
       "3": [
@@ -84,5 +83,4 @@
       ]
     }
   }
-  
 ]

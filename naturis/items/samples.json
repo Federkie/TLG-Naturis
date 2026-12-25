@@ -1,65 +1,59 @@
 [
-  {
-    "type": "ITEM",
-    "subtypes": ["COMESTIBLE"],
-    "id": "naturis_sample_small",
-    "symbol": "q",
-    "color": "red",
-    "name": { "str": "naturis sample small" },
-    "description": "A sample of a small Naturis monster, ready for further examination.",
-    "price_postapoc": "20 cent",
-    "material": ["flesh"],
-    "flags": ["INEDIBLE"],
-    "spoils_in": "3 days",
-    "comestible_type": "FOOD",
-    "weight": "114 g",
-    "volume": "250 ml"
-  },
-  {
-    "type": "ITEM",
-    "subtypes": ["COMESTIBLE"],
-    "id": "naturis_sample_normal",
-    "symbol": "q",
-    "color": "red",
-    "name": { "str": "naturis sample normal" },
-    "description": "A sample of a medium Naturis monster, ready for further examination.",
-    "price_postapoc": "40 cent",
-    "material": ["flesh"],
-    "flags": ["INEDIBLE"],
-    "spoils_in": "6 days",
-    "comestible_type": "FOOD",
-    "weight": "114 g",
-    "volume": "250 ml"
-  },
-  {
-    "id": "naturis_sample_small_pres",
-    "type": "ITEM",
-    "subtypes": ["COMESTIBLE"],
-    "name": { "str": "preserved naturis sample (small)" },
-    "description": "A naturis sample, it has been preserved in alcohol to increase its durability.",
-    "weight": "850 g",
-    "volume": "680 ml",
-    "longest_side": "132 mm",
-    "price_postapoc": "25 cent",
-    "material": ["glass", "flesh"],
-    "flags": ["INEDIBLE"],
-    "spoils_in": "40 days",
-    "comestible_type": "FOOD",
-    "symbol": "%",
-    "color": "white",
-    "melee_damage": { "bash": 8 }
-  },
-  {
-    "id": "naturis_sample_normal_pres",
-    "type": "ITEM",
-    "subtypes": ["COMESTIBLE"],
-    "copy-from": "naturis_sample_small_pres",
-    "name": { "str": "preserved naturis sample (normal)" },
-    "description": "A naturis sample, it has been preserved in alcohol to increase its durability."
-  }
-  
-  
-  
-  
-  
-]
+{
+  "type": "ITEM",
+  "subtypes": ["COMESTIBLE"],
+  "id": "naturis_sample_small",
+  "symbol": "q",
+  "color": "red",
+  "name": { "str": "naturis sample small" },
+  "description": "A sample of a small Naturis monster, ready for further examination.",
+  "price_postapoc": "20 cent",
+  "material": ["flesh"],
+  "flags": ["INEDIBLE"],
+  "comestible_type": "FOOD",
+  "spoils_in": "4 days",
+  "weight": "114 g",
+  "volume": "250 ml"
+},
+{
+  "type": "ITEM",
+  "subtypes": ["COMESTIBLE"],
+  "id": "naturis_sample_normal",
+  "symbol": "q",
+  "color": "red",
+  "name": { "str": "naturis sample normal" },
+  "description": "A sample of a medium Naturis monster, ready for further examination.",
+  "price_postapoc": "40 cent",
+  "material": ["flesh"],
+  "flags": ["INEDIBLE"],
+  "spoils_in": "7 days",
+  "comestible_type": "FOOD",
+  "weight": "114 g",
+  "volume": "250 ml"
+},
+{
+  "id": "naturis_sample_small_pres",
+  "type": "ITEM",
+  "subtypes": ["COMESTIBLE"],
+  "name": { "str": "preserved naturis sample (small)" },
+  "description": "A naturis sample, it has been preserved in alcohol to increase its durability.",
+  "weight": "850 g",
+  "volume": "680 ml",
+  "longest_side": "132 mm",
+  "price_postapoc": "25 cent",
+  "material": ["glass", "flesh"],
+  "flags": ["INEDIBLE"],
+  "spoils_in": "40 days",
+  "comestible_type": "FOOD",
+  "symbol": "%",
+  "color": "white",
+  "melee_damage": { "bash": 8 }
+},
+{
+  "id": "naturis_sample_normal_pres",
+  "type": "ITEM",
+  "subtypes": ["COMESTIBLE"],
+  "copy-from": "naturis_sample_small_pres",
+  "name": { "str": "preserved naturis sample (normal)" },
+  "description": "A naturis sample, it has been preserved in alcohol to increase its durability."
+}]

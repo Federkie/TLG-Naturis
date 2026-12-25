@@ -1357,7 +1357,7 @@
     }]
   }
 },
-  {
+{
   "type": "terrain",
   "id": "t_scratch_marks_concr",
   "name": "scratch marks",
@@ -1375,56 +1375,56 @@
     "TRANSPARENT"
   ]
 },
-  {
-    "type": "terrain",
-    "id": "t_linoleum_white_trigger",
-    "name": "linoleum tile",
-    "looks_like": "t_linoleum_white",
-    "description": "A section of flooring made out of a tough, rubbery material.  Colored a simple white.  Can support a roof.",
-    "symbol": ".",
-    "color": "white",
-    "connect_groups": ["INDOORFLOOR", "LINOLEUM"],
-    "connects_to": "LINOLEUM",
-    "move_cost": 2,
-    "coverage": 0,
-    "flags": ["TRANSPARENT", "SUPPORTS_ROOF", "COLLAPSES", "INDOORS", "FLAT", "ROAD"],
-    "bash": {
-      "sound": "SMASH!",
-      "ter_set": "t_open_air",
-      "str_min": 50,
-      "str_max": 400,
-      "str_min_supported": 100,
-      "items": [{ "item": "splinter", "count": [0, 8] }, { "item": "nail", "charges": [0, 10] }]
-    }
+{
+  "type": "terrain",
+  "id": "t_linoleum_white_trigger",
+  "name": "linoleum tile",
+  "looks_like": "t_linoleum_white",
+  "description": "A section of flooring made out of a tough, rubbery material.  Colored a simple white.  Can support a roof.",
+  "symbol": ".",
+  "color": "white",
+  "connect_groups": ["INDOORFLOOR", "LINOLEUM"],
+  "connects_to": "LINOLEUM",
+  "move_cost": 2,
+  "coverage": 0,
+  "flags": ["TRANSPARENT", "SUPPORTS_ROOF", "COLLAPSES", "INDOORS", "FLAT", "ROAD"],
+  "bash": {
+    "sound": "SMASH!",
+    "ter_set": "t_open_air",
+    "str_min": 50,
+    "str_max": 400,
+    "str_min_supported": 100,
+    "items": [{ "item": "splinter", "count": [0, 8] }, { "item": "nail", "charges": [0, 10] }]
+  }
+},
+{
+  "type": "terrain",
+  "id": "t_vat_raptor",
+  "name": "cloning vat",
+  "description": "A vat full of solution, probably intended to hold growing clones of raptors or other life forms.",
+  "symbol": "0",
+  "color": "light_cyan",
+  "looks_like": "f_standing_tank",
+  "move_cost": 0,
+  "coverage": 40,
+  "concealment": 40,
+  "roof": "t_flat_roof",
+  "connect_groups": "WALL",
+  "connects_to": "WALL",
+  "flags": ["TRANSPARENT", "SEALED", "PLACE_ITEM", "WALL", "NO_SPOIL"],
+  "bash": {
+    "str_min": 2,
+    "str_max": 80,
+    "sound": "ker-rash!",
+    "sound_fail": "plunk.",
+    "sound_vol": 16,
+    "sound_fail_vol": 12,
+    "ter_set": "t_vat_raptor_destroyed",
+    "items": [{ "item": "glass_shard", "count": [42, 84] }, { "item": "naturis_sample_small", "count": [0, 2] }]
   },
-    {
-    "type": "terrain",
-    "id": "t_vat_raptor",
-    "name": "cloning vat",
-    "description": "A vat full of solution, probably intended to hold growing clones of raptors or other life forms.",
-    "symbol": "0",
-    "color": "light_cyan",
-    "looks_like": "f_standing_tank",
-    "move_cost": 0,
-    "coverage": 40,
-    "concealment": 40,
-    "roof": "t_flat_roof",
-    "connect_groups": "WALL",
-    "connects_to": "WALL",
-    "flags": ["TRANSPARENT", "SEALED", "PLACE_ITEM", "WALL", "NO_SPOIL"],
-    "bash": {
-      "str_min": 2,
-      "str_max": 80,
-      "sound": "ker-rash!",
-      "sound_fail": "plunk.",
-      "sound_vol": 16,
-      "sound_fail_vol": 12,
-      "ter_set": "t_vat_raptor_destroyed",
-      "items": [{ "item": "glass_shard", "count": [42, 84] }, { "item": "naturis_sample_small", "count": [0, 2] }]
-    },
-    "shoot": { "chance_to_hit": 50, "reduce_damage": [50, 70], "reduce_damage_laser": [2, 12], "destroy_damage": [5, 30] }
-  },
-  {
+  "shoot": { "chance_to_hit": 50, "reduce_damage": [50, 70], "reduce_damage_laser": [2, 12], "destroy_damage": [5, 30] }
+},
+{
   "type": "terrain",
   "id": "t_vat_raptor_destroyed",
   "name": "destroyed cloning vat",
@@ -1452,10 +1452,10 @@
   "symbol": "/",
   "color": "cyan",
   "light_emitted": 10,
-  "light_color": [ 140, 240, 220 ],
+  "light_color": [140, 240, 220],
   "coverage": 25,
   "move_cost": -1,
-    "emissions": [
+  "emissions": [
     "emit_strange_aura"
   ],
   "bash": {
@@ -1467,5 +1467,100 @@
   "flags": [
     "TRANSPARENT"
   ]
-}
-]
+},
+{
+  "type": "terrain",
+  "id": "t_flower_fire",
+  "name": "fire flower",
+  "description": "A small, red flower. It gives off a reddish light and radiates a pleasant warmth.",
+  "symbol": "#",
+  "color": "red",
+  "move_cost": 3,
+  "coverage": 20,
+  "concealment": 20,
+  "flags": [
+    "TRANSPARENT",
+    "DIGGABLE",
+    "FLAT",
+    "THIN_OBSTACLE",
+    "SHRUB",
+    "SMALL_HIDE"
+  ],
+  "examine_action": "harvest_ter",
+  "harvest_by_season": [
+  {
+    "seasons": [
+      "spring"
+    ],
+    "id": "flower_fire_harvest"
+  }],
+  "transforms_into": "t_flower_fire_harvested",
+  "light_emitted": 5,
+  "light_color": [120, 15, 20],
+  "bash": {
+    "str_min": 2,
+    "str_max": 6,
+    "sound": "crunch.",
+    "sound_fail": "whish.",
+    "ter_set": "t_dirt",
+    "items": [
+    {
+      "item": "withered",
+      "prob": 50,
+      "count": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "leaves",
+      "count": [
+        1,
+        2
+      ]
+    }]
+  }
+},
+{
+  "type": "terrain",
+  "id": "t_flower_fire_harvested",
+  "name": "fire flower stump",
+  "description": "A short plant harvested.",
+  "symbol": "#",
+  "color": "red",
+  "move_cost": 3,
+  "coverage": 20,
+  "concealment": 20,
+  "flags": [
+    "TRANSPARENT",
+    "DIGGABLE",
+    "FLAT",
+    "THIN_OBSTACLE",
+    "SHRUB",
+    "HARVESTED",
+    "SMALL_HIDE"
+  ],
+  "bash": {
+    "str_min": 2,
+    "str_max": 6,
+    "sound": "crunch.",
+    "sound_fail": "whish.",
+    "ter_set": "t_dirt",
+    "items": [
+    {
+      "item": "withered",
+      "prob": 50,
+      "count": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "leaves",
+      "count": [
+        1,
+        2
+      ]
+    }]
+  }
+}]
