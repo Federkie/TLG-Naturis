@@ -49,5 +49,5 @@ Rather than existing alongside the main game, naturis is intended to integrate s
 Note: In either case it is recommended that, if updating the mod, to delete the older version of the folder rather than just dumping the new one onto the old one.
 
 ## Credits
-The concept and code of the extraction system and the achievements are based on the [Mystical Innawood](https://github.com/Standing-Storm/mystical-innawood)
+The concept and code of the extracts and the achievements are based on the [Mystical Innawood](https://github.com/Standing-Storm/mystical-innawood)
 mod by [@Standing-Storm](https://github.com/Standing-Storm)
