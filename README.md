@@ -14,6 +14,7 @@ Naturis adds a range of creatures and gives players new reasons to explore the w
 <img src="naturis/screenshots/dog.jpg" width="600">
 
 - **A living ecosystem:** Creatures can hunt, feed, defend themselves, lay eggs, and compete with other species.
+<img src="naturis/screenshots/live.jpg" width="600">
 
 - **Hunting and tracking:** Find monster habitats, investigate nests, and take on hunting missions. However, the goal is not a quest system. The player must decide for themselves what to hunt and why.
 
