@@ -25,7 +25,7 @@ Naturis adds a range of creatures and gives players new reasons to explore the w
 <img src="naturis/screenshots/lab_2.jpg" width="600">
 
 - **Pets:** Hatch raptors, raise them, and have them fight by your side. They provide the player with various bonuses, can learn new abilities, and feature their own unique mutations.
-<img src="screenshots/raptor.jpg" width="600">
+<img src="naturis/screenshots/raptor.jpg" width="600">
 
 ### The idea behind Naturis
 <p align="center">
